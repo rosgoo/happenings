@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-26T18:36:20.733904+00:00",
+ "generated_at": "2026-11-30T21:37:57.070919+00:00",
  "city": "nyc",
  "probed": 120,
  "requests": 543,
@@ -93,7 +93,7 @@
      "url": "https://www.bownehouse.org/events?format=json",
      "title": "Events",
      "collection_id": "5e2a09271c8a125886405f41",
-     "upcoming": 5,
+     "upcoming": 6,
      "past": 17
     }
    ],
@@ -504,7 +504,7 @@
      "url": "https://www.smushgallery.com/calendar?format=json",
      "title": "Calendar",
      "collection_id": "62f676504a05270d48a93255",
-     "upcoming": 20,
+     "upcoming": 21,
      "past": 30
     }
    ],
@@ -641,7 +641,7 @@
      "url": "https://thetanknyc.org/calendar-1?format=json",
      "title": "Tank Calendar",
      "collection_id": "5aff0157575d1f7fda332aee",
-     "upcoming": 29,
+     "upcoming": 32,
      "past": 30
     }
    ],
@@ -982,7 +982,7 @@
      "url": "https://www.os-nyc.com/events?format=json",
      "title": "EVENTS",
      "collection_id": "6220ef3adf8c823174cf8c63",
-     "upcoming": 2,
+     "upcoming": 1,
      "past": 30
     }
    ],

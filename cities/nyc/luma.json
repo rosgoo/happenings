@@ -1,7 +1,7 @@
 {
  "city": "nyc",
  "place": "nyc",
- "generated_at": "2026-11-26T18:36:20.645909+00:00",
+ "generated_at": "2026-11-30T21:37:56.972189+00:00",
  "calendars": [
   {
    "id": "cal-61Cv6COs4g9GKw7",
@@ -962,6 +962,14 @@
    "total": 30,
    "upcoming": 3,
    "checked_at": "2026-11-23T20:29:35.273407+00:00"
+  },
+  {
+   "id": "cal-EGGTAVAEDwmoRcz",
+   "name": "NYMM",
+   "ok": true,
+   "total": 12,
+   "upcoming": 3,
+   "checked_at": "2026-11-30T21:37:50.979027+00:00"
   },
   {
    "id": "cal-8x55tE86VtAD07z",
@@ -3210,6 +3218,46 @@
    "total": 25,
    "upcoming": 1,
    "checked_at": "2026-11-26T18:36:19.244049+00:00"
+  },
+  {
+   "id": "cal-zMYRZH7pXg88oHw",
+   "name": "Personal",
+   "ok": true,
+   "total": 2,
+   "upcoming": 1,
+   "checked_at": "2026-11-30T21:37:49.779556+00:00"
+  },
+  {
+   "id": "cal-XcMpy1tLcMbeoah",
+   "name": "letters for later",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-11-30T21:37:52.469523+00:00"
+  },
+  {
+   "id": "cal-LHPOPaB18xZkD4j",
+   "name": "Colectivo",
+   "ok": true,
+   "total": 27,
+   "upcoming": 1,
+   "checked_at": "2026-11-30T21:37:54.122859+00:00"
+  },
+  {
+   "id": "cal-FGqwQ6RDvZepU92",
+   "name": "Personal",
+   "ok": true,
+   "total": 3,
+   "upcoming": 1,
+   "checked_at": "2026-11-30T21:37:55.505883+00:00"
+  },
+  {
+   "id": "cal-GZ0rCOak6tApo8R",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-11-30T21:37:56.972165+00:00"
   }
  ]
 }
