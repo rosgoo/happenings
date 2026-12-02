@@ -16,7 +16,7 @@
   "than inheriting one point per host -- which is what lets a club with",
   "three rooms place all three correctly."
  ],
- "generated_at": "2026-11-30T21:49:40.464049+00:00",
+ "generated_at": "2026-12-02T04:29:26.276855+00:00",
  "city": "nyc",
  "source": "jsonld.py",
  "min_events": 2,
@@ -25,7 +25,7 @@
    "host": "newyorkcomedyclub.com",
    "name": "New York Comedy Club",
    "url": "https://newyorkcomedyclub.com/calendar",
-   "events": 218,
+   "events": 232,
    "locations": [
     "New York Comedy Club",
     "New York Comedy Club Upper West Side",
@@ -47,7 +47,7 @@
    "host": "thetinycupboard.com",
    "name": "The Tiny Cupboard",
    "url": "https://www.thetinycupboard.com/calendar",
-   "events": 110,
+   "events": 102,
    "locations": [
     "The Tiny Cupboard"
    ],
@@ -70,8 +70,7 @@
    "events": 16,
    "locations": [
     "New York Transit Museum, Brooklyn",
-    "Off-Site",
-    "Virtual"
+    "Off-Site"
    ],
    "types": [
     "Event"
@@ -322,6 +321,28 @@
    "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
   },
   {
+   "host": "lighthousemuseum.org",
+   "name": "National Lighthouse Museum",
+   "url": "https://lighthousemuseum.org/events/",
+   "events": 3,
+   "locations": [
+    "National Lighthouse Museum"
+   ],
+   "types": [
+    "Event"
+   ],
+   "status": 200,
+   "error": null,
+   "mode": "listing",
+   "prefix": null,
+   "links": 0,
+   "lat": 40.6407356,
+   "lon": -74.0734107,
+   "borough": "Staten Island",
+   "skip": true,
+   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
+  },
+  {
    "host": "historichousetrust.org",
    "name": "Lewis Howard Latimer House Museum",
    "url": "https://historichousetrust.org/events/",
@@ -341,48 +362,6 @@
    "lat": 40.7660962,
    "lon": -73.829377,
    "borough": "Queens",
-   "skip": true,
-   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
-  },
-  {
-   "host": "lighthousemuseum.org",
-   "name": "National Lighthouse Museum",
-   "url": "https://lighthousemuseum.org/events/",
-   "events": 2,
-   "locations": [],
-   "types": [
-    "Event"
-   ],
-   "status": 200,
-   "error": null,
-   "mode": "listing",
-   "prefix": null,
-   "links": 0,
-   "lat": 40.6407356,
-   "lon": -74.0734107,
-   "borough": "Staten Island",
-   "skip": true,
-   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
-  },
-  {
-   "host": "waterfrontmuseum.org",
-   "name": "The Waterfront Museum",
-   "url": "https://waterfrontmuseum.org/event/four-paintings/",
-   "events": 1,
-   "locations": [
-    "Waterfront Museum"
-   ],
-   "types": [
-    "Event"
-   ],
-   "status": 200,
-   "error": null,
-   "mode": "detail",
-   "prefix": "/event",
-   "links": 1,
-   "lat": 40.6752349,
-   "lon": -74.018312,
-   "borough": "Brooklyn",
    "skip": true,
    "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
   },
@@ -535,7 +514,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 35,
+   "links": 36,
    "lat": 40.6443066,
    "lon": -74.1017627,
    "borough": "Staten Island",
@@ -623,7 +602,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 120,
+   "links": 121,
    "lat": 40.7473981,
    "lon": -73.9922667,
    "borough": "Manhattan",
@@ -649,6 +628,24 @@
    "why": "Already fetched as a Squarespace collection. One venue, one adapter."
   },
   {
+   "host": "waterfrontmuseum.org",
+   "name": "The Waterfront Museum",
+   "url": "https://waterfrontmuseum.org/event/four-paintings/",
+   "events": 0,
+   "locations": [],
+   "types": [],
+   "status": 200,
+   "error": null,
+   "mode": "detail",
+   "prefix": "/event",
+   "links": 0,
+   "lat": 40.6752349,
+   "lon": -74.018312,
+   "borough": "Brooklyn",
+   "skip": true,
+   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
+  },
+  {
    "host": "wonderville.nyc",
    "name": "Wonderville",
    "url": "https://www.wonderville.nyc/events",
@@ -659,7 +656,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 161,
+   "links": 160,
    "lat": 40.6924111,
    "lon": -73.9275164,
    "borough": "Brooklyn",
@@ -745,7 +742,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 8,
+   "links": 10,
    "lat": 40.6947588,
    "lon": -73.9614259,
    "borough": "Brooklyn"
@@ -761,7 +758,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/program",
-   "links": 41,
+   "links": 42,
    "lat": 40.7273136,
    "lon": -73.951608,
    "borough": "Brooklyn",
@@ -779,7 +776,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 2,
+   "links": 1,
    "lat": 40.6089555,
    "lon": -73.7339552,
    "borough": null,
@@ -867,7 +864,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 31,
+   "links": 30,
    "lat": 40.7159355,
    "lon": -73.9964993,
    "borough": "Manhattan",
@@ -957,7 +954,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 8,
+   "links": 7,
    "lat": 40.739633,
    "lon": -74.0089385,
    "borough": "Manhattan"

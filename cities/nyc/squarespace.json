@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T21:37:57.070919+00:00",
+ "generated_at": "2026-12-02T04:17:49.412704+00:00",
  "city": "nyc",
  "probed": 120,
  "requests": 543,
@@ -13,7 +13,7 @@
      "url": "https://www.frauncestavernmuseum.org/events-calendar?format=json",
      "title": "Calendar of Events",
      "collection_id": "58da88e615d5db908fcda484",
-     "upcoming": 2,
+     "upcoming": 1,
      "past": 30
     }
    ],
@@ -28,7 +28,7 @@
      "url": "https://noblemaritime.org/events?format=json",
      "title": "Events",
      "collection_id": "56c3845840261db04aaa8260",
-     "upcoming": 5,
+     "upcoming": 6,
      "past": 30
     }
    ],
@@ -504,7 +504,7 @@
      "url": "https://www.smushgallery.com/calendar?format=json",
      "title": "Calendar",
      "collection_id": "62f676504a05270d48a93255",
-     "upcoming": 21,
+     "upcoming": 20,
      "past": 30
     }
    ],
@@ -641,7 +641,7 @@
      "url": "https://thetanknyc.org/calendar-1?format=json",
      "title": "Tank Calendar",
      "collection_id": "5aff0157575d1f7fda332aee",
-     "upcoming": 32,
+     "upcoming": 33,
      "past": 30
     }
    ],
@@ -982,7 +982,7 @@
      "url": "https://www.os-nyc.com/events?format=json",
      "title": "EVENTS",
      "collection_id": "6220ef3adf8c823174cf8c63",
-     "upcoming": 1,
+     "upcoming": 0,
      "past": 30
     }
    ],
