@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T04:17:49.412704+00:00",
+ "generated_at": "2026-12-04T06:53:07.276204+00:00",
  "city": "nyc",
  "probed": 120,
- "requests": 543,
+ "requests": 544,
  "venues": [
   {
    "host": "www.frauncestavernmuseum.org",
@@ -28,7 +28,7 @@
      "url": "https://noblemaritime.org/events?format=json",
      "title": "Events",
      "collection_id": "56c3845840261db04aaa8260",
-     "upcoming": 6,
+     "upcoming": 5,
      "past": 30
     }
    ],
@@ -187,7 +187,7 @@
      "url": "https://440gallery.com/new-events?format=json",
      "title": "Events",
      "collection_id": "554d4368e4b09c38677f8e44",
-     "upcoming": 3,
+     "upcoming": 7,
      "past": 30
     }
    ],
@@ -381,7 +381,7 @@
      "url": "https://www.printcenternewyork.org/public-programs?format=json",
      "title": "Programs",
      "collection_id": "62f5191254684c274c1be9c9",
-     "upcoming": 4,
+     "upcoming": 3,
      "past": 30
     }
    ],
@@ -698,7 +698,7 @@
      "url": "https://www.filmnoircinema.com/program?format=json",
      "title": "Program",
      "collection_id": "58dc341f2e69cf921e5f1b56",
-     "upcoming": 11,
+     "upcoming": 10,
      "past": 30
     }
    ],
@@ -787,7 +787,7 @@
    "name": "Ortega y Gasset Projects",
    "origin": "https://www.oygprojects.com",
    "collections": [],
-   "tried": 4
+   "tried": 5
   },
   {
    "host": "www.parkslopeperformingarts.com",

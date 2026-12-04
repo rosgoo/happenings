@@ -16,7 +16,7 @@
   "than inheriting one point per host -- which is what lets a club with",
   "three rooms place all three correctly."
  ],
- "generated_at": "2026-12-02T04:29:26.276855+00:00",
+ "generated_at": "2026-12-04T07:04:07.896357+00:00",
  "city": "nyc",
  "source": "jsonld.py",
  "min_events": 2,
@@ -70,7 +70,8 @@
    "events": 16,
    "locations": [
     "New York Transit Museum, Brooklyn",
-    "Off-Site"
+    "Off-Site",
+    "Virtual"
    ],
    "types": [
     "Event"
@@ -251,16 +252,16 @@
    "url": "https://www.newyorkcitytheatre.com/shows",
    "events": 6,
    "locations": [
-    "David H Koch Theater",
-    "Greenwich House Theater",
-    "Nederlander Theater",
-    "Perelman Performing Arts Center",
-    "Radio City Music Hall",
-    "Richard Rodgers Theater"
+    "Bergen Performing Arts Center",
+    "Hackensack Meridian Health Theatre",
+    "Landmark Loews Jersey Theatre",
+    "MetLife Stadium",
+    "Stone Pony",
+    "The Vogel At Count Basie Center for the Arts"
    ],
    "types": [
     "Event",
-    "TheaterEvent"
+    "MusicEvent"
    ],
    "status": 200,
    "error": null,
@@ -277,7 +278,7 @@
    "host": "www.hobokenmuseum.org",
    "name": "Hoboken Fire Department Museum",
    "url": "https://hobokenmuseum.org/events/",
-   "events": 4,
+   "events": 6,
    "locations": [
     "Hoboken Historical Museum"
    ],
@@ -294,31 +295,6 @@
    "borough": null,
    "skip": true,
    "why": "Hoboken, New Jersey. The census swept a bounding box; normalize would reject every row as outside nyc, so the honest place to stop is before the request."
-  },
-  {
-   "host": "www.statenislandmuseum.org",
-   "name": "Staten Island Museum",
-   "url": "https://www.statenislandmuseum.org/events",
-   "events": 4,
-   "locations": [
-    "Blue Heron Park",
-    "Great Kills Park",
-    "Silver Lake Park",
-    "Staten Island Museum at Snug Harbor"
-   ],
-   "types": [
-    "Event"
-   ],
-   "status": 200,
-   "error": null,
-   "mode": "listing",
-   "prefix": null,
-   "links": 0,
-   "lat": 40.6445211,
-   "lon": -74.1027489,
-   "borough": "Staten Island",
-   "skip": true,
-   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
   },
   {
    "host": "lighthousemuseum.org",
@@ -343,6 +319,30 @@
    "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
   },
   {
+   "host": "www.statenislandmuseum.org",
+   "name": "Staten Island Museum",
+   "url": "https://www.statenislandmuseum.org/events",
+   "events": 3,
+   "locations": [
+    "Blue Heron Park",
+    "Great Kills Park",
+    "Staten Island Museum at Snug Harbor"
+   ],
+   "types": [
+    "Event"
+   ],
+   "status": 200,
+   "error": null,
+   "mode": "listing",
+   "prefix": null,
+   "links": 0,
+   "lat": 40.6445211,
+   "lon": -74.1027489,
+   "borough": "Staten Island",
+   "skip": true,
+   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
+  },
+  {
    "host": "historichousetrust.org",
    "name": "Lewis Howard Latimer House Museum",
    "url": "https://historichousetrust.org/events/",
@@ -362,6 +362,28 @@
    "lat": 40.7660962,
    "lon": -73.829377,
    "borough": "Queens",
+   "skip": true,
+   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
+  },
+  {
+   "host": "waterfrontmuseum.org",
+   "name": "The Waterfront Museum",
+   "url": "https://waterfrontmuseum.org/event/four-paintings/",
+   "events": 1,
+   "locations": [
+    "Waterfront Museum"
+   ],
+   "types": [
+    "Event"
+   ],
+   "status": 200,
+   "error": null,
+   "mode": "detail",
+   "prefix": "/event",
+   "links": 1,
+   "lat": 40.6752349,
+   "lon": -74.018312,
+   "borough": "Brooklyn",
    "skip": true,
    "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
   },
@@ -514,7 +536,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 36,
+   "links": 35,
    "lat": 40.6443066,
    "lon": -74.1017627,
    "borough": "Staten Island",
@@ -628,24 +650,6 @@
    "why": "Already fetched as a Squarespace collection. One venue, one adapter."
   },
   {
-   "host": "waterfrontmuseum.org",
-   "name": "The Waterfront Museum",
-   "url": "https://waterfrontmuseum.org/event/four-paintings/",
-   "events": 0,
-   "locations": [],
-   "types": [],
-   "status": 200,
-   "error": null,
-   "mode": "detail",
-   "prefix": "/event",
-   "links": 0,
-   "lat": 40.6752349,
-   "lon": -74.018312,
-   "borough": "Brooklyn",
-   "skip": true,
-   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
-  },
-  {
    "host": "wonderville.nyc",
    "name": "Wonderville",
    "url": "https://www.wonderville.nyc/events",
@@ -656,7 +660,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 160,
+   "links": 159,
    "lat": 40.6924111,
    "lon": -73.9275164,
    "borough": "Brooklyn",
@@ -742,7 +746,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 10,
+   "links": 9,
    "lat": 40.6947588,
    "lon": -73.9614259,
    "borough": "Brooklyn"
@@ -758,7 +762,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/program",
-   "links": 42,
+   "links": 41,
    "lat": 40.7273136,
    "lon": -73.951608,
    "borough": "Brooklyn",
@@ -864,7 +868,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 30,
+   "links": 31,
    "lat": 40.7159355,
    "lon": -73.9964993,
    "borough": "Manhattan",
@@ -954,7 +958,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 7,
+   "links": 11,
    "lat": 40.739633,
    "lon": -74.0089385,
    "borough": "Manhattan"

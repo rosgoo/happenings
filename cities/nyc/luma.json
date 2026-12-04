@@ -1,7 +1,7 @@
 {
  "city": "nyc",
  "place": "nyc",
- "generated_at": "2026-12-02T04:17:49.314339+00:00",
+ "generated_at": "2026-12-04T06:53:07.199738+00:00",
  "calendars": [
   {
    "id": "cal-61Cv6COs4g9GKw7",
@@ -202,6 +202,14 @@
    "total": 11,
    "upcoming": 10,
    "checked_at": "2026-10-12T18:09:47.067811+00:00"
+  },
+  {
+   "id": "cal-HPXRdbiYAaKjHAz",
+   "name": "Chinatown Soup",
+   "ok": true,
+   "total": 53,
+   "upcoming": 10,
+   "checked_at": "2026-12-04T06:52:55.113188+00:00"
   },
   {
    "id": "cal-qbsfYMOG654KgPf",
@@ -722,6 +730,22 @@
    "total": 149,
    "upcoming": 4,
    "checked_at": "2026-11-23T20:29:50.441245+00:00"
+  },
+  {
+   "id": "cal-AC2xY9u7uJDXRhr",
+   "name": "Open Book Club",
+   "ok": true,
+   "total": 8,
+   "upcoming": 4,
+   "checked_at": "2026-12-04T06:52:52.059375+00:00"
+  },
+  {
+   "id": "cal-mqqsxUcYL42wHDX",
+   "name": "Personal",
+   "ok": true,
+   "total": 17,
+   "upcoming": 4,
+   "checked_at": "2026-12-04T06:52:53.573367+00:00"
   },
   {
    "id": "cal-dTkKDhuPFba9zmb",
@@ -1442,6 +1466,46 @@
    "total": 6,
    "upcoming": 2,
    "checked_at": "2026-12-02T04:17:47.843506+00:00"
+  },
+  {
+   "id": "cal-xSWQiFmmGsTBDXf",
+   "name": "Newlab Events",
+   "ok": true,
+   "total": 2,
+   "upcoming": 2,
+   "checked_at": "2026-12-04T06:52:50.650488+00:00"
+  },
+  {
+   "id": "cal-XkkW5wBGn3akT4V",
+   "name": "Personal",
+   "ok": true,
+   "total": 6,
+   "upcoming": 2,
+   "checked_at": "2026-12-04T06:52:56.605571+00:00"
+  },
+  {
+   "id": "cal-AEjPXoyVYFwHMqk",
+   "name": "GELA Events",
+   "ok": true,
+   "total": 31,
+   "upcoming": 2,
+   "checked_at": "2026-12-04T06:52:58.144635+00:00"
+  },
+  {
+   "id": "cal-7clGZbCLbKVOKBY",
+   "name": "Personal",
+   "ok": true,
+   "total": 14,
+   "upcoming": 2,
+   "checked_at": "2026-12-04T06:53:01.171189+00:00"
+  },
+  {
+   "id": "cal-cqQJA85RnUrKGW5",
+   "name": "Personal",
+   "ok": true,
+   "total": 3,
+   "upcoming": 2,
+   "checked_at": "2026-12-04T06:53:04.062275+00:00"
   },
   {
    "id": "cal-7vvbL2BqUXZ74hj",
@@ -3298,6 +3362,38 @@
    "total": 7,
    "upcoming": 1,
    "checked_at": "2026-12-02T04:17:49.314318+00:00"
+  },
+  {
+   "id": "cal-PfxibTKE1pwSYtB",
+   "name": "Personal",
+   "ok": true,
+   "total": 7,
+   "upcoming": 1,
+   "checked_at": "2026-12-04T06:52:59.642872+00:00"
+  },
+  {
+   "id": "cal-1AYmspoDP9YFk4G",
+   "name": "Personal",
+   "ok": true,
+   "total": 4,
+   "upcoming": 1,
+   "checked_at": "2026-12-04T06:53:02.562733+00:00"
+  },
+  {
+   "id": "cal-j2YE4qx9tjAPD8K",
+   "name": "Personal",
+   "ok": true,
+   "total": 3,
+   "upcoming": 1,
+   "checked_at": "2026-12-04T06:53:05.556503+00:00"
+  },
+  {
+   "id": "cal-XgJrmhqnPrS2lO0",
+   "name": "Personal",
+   "ok": true,
+   "total": 58,
+   "upcoming": 1,
+   "checked_at": "2026-12-04T06:53:07.199714+00:00"
   }
  ]
 }
