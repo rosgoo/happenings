@@ -16,7 +16,7 @@
   "than inheriting one point per host -- which is what lets a club with",
   "three rooms place all three correctly."
  ],
- "generated_at": "2026-12-04T07:04:07.896357+00:00",
+ "generated_at": "2026-12-07T22:16:38.551783+00:00",
  "city": "nyc",
  "source": "jsonld.py",
  "min_events": 2,
@@ -47,7 +47,7 @@
    "host": "thetinycupboard.com",
    "name": "The Tiny Cupboard",
    "url": "https://www.thetinycupboard.com/calendar",
-   "events": 102,
+   "events": 105,
    "locations": [
     "The Tiny Cupboard"
    ],
@@ -158,7 +158,6 @@
    "url": "https://cityparksfoundation.org/calendar",
    "events": 10,
    "locations": [
-    "Bronx",
     "Brooklyn",
     "Manhattan",
     "Queens",
@@ -177,6 +176,29 @@
    "borough": "Manhattan",
    "skip": true,
    "why": "Already in cities/nyc/wordpress.json and skipped there too. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
+  },
+  {
+   "host": "www.statenislandmuseum.org",
+   "name": "Staten Island Museum",
+   "url": "https://www.statenislandmuseum.org/events",
+   "events": 8,
+   "locations": [
+    "Blue Heron Park",
+    "Great Kills Park"
+   ],
+   "types": [
+    "Event"
+   ],
+   "status": 200,
+   "error": null,
+   "mode": "listing",
+   "prefix": null,
+   "links": 0,
+   "lat": 40.6445211,
+   "lon": -74.1027489,
+   "borough": "Staten Island",
+   "skip": true,
+   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
   },
   {
    "host": "lucidbody.com",
@@ -200,28 +222,6 @@
    "borough": "Manhattan",
    "skip": true,
    "why": "Already in cities/nyc/wordpress.json and skipped there too. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
-  },
-  {
-   "host": "mvhm.org",
-   "name": "Mount Vernon Hotel Museum",
-   "url": "https://mvhm.org/events/",
-   "events": 6,
-   "locations": [
-    "Mount Vernon Hotel Museum &amp; Garden"
-   ],
-   "types": [
-    "Event"
-   ],
-   "status": 200,
-   "error": null,
-   "mode": "listing",
-   "prefix": null,
-   "links": 0,
-   "lat": 40.7605217,
-   "lon": -73.9597128,
-   "borough": "Manhattan",
-   "skip": true,
-   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
   },
   {
    "host": "societyillustrators.org",
@@ -252,16 +252,17 @@
    "url": "https://www.newyorkcitytheatre.com/shows",
    "events": 6,
    "locations": [
-    "Bergen Performing Arts Center",
-    "Hackensack Meridian Health Theatre",
-    "Landmark Loews Jersey Theatre",
+    "David H Koch Theater",
     "MetLife Stadium",
-    "Stone Pony",
-    "The Vogel At Count Basie Center for the Arts"
+    "Nederlander Theater",
+    "Perelman Performing Arts Center",
+    "Radio City Music Hall",
+    "Richard Rodgers Theater"
    ],
    "types": [
     "Event",
-    "MusicEvent"
+    "MusicEvent",
+    "TheaterEvent"
    ],
    "status": 200,
    "error": null,
@@ -297,6 +298,28 @@
    "why": "Hoboken, New Jersey. The census swept a bounding box; normalize would reject every row as outside nyc, so the honest place to stop is before the request."
   },
   {
+   "host": "mvhm.org",
+   "name": "Mount Vernon Hotel Museum",
+   "url": "https://mvhm.org/events/",
+   "events": 5,
+   "locations": [
+    "Mount Vernon Hotel Museum &amp; Garden"
+   ],
+   "types": [
+    "Event"
+   ],
+   "status": 200,
+   "error": null,
+   "mode": "listing",
+   "prefix": null,
+   "links": 0,
+   "lat": 40.7605217,
+   "lon": -73.9597128,
+   "borough": "Manhattan",
+   "skip": true,
+   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
+  },
+  {
    "host": "lighthousemuseum.org",
    "name": "National Lighthouse Museum",
    "url": "https://lighthousemuseum.org/events/",
@@ -314,30 +337,6 @@
    "links": 0,
    "lat": 40.6407356,
    "lon": -74.0734107,
-   "borough": "Staten Island",
-   "skip": true,
-   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
-  },
-  {
-   "host": "www.statenislandmuseum.org",
-   "name": "Staten Island Museum",
-   "url": "https://www.statenislandmuseum.org/events",
-   "events": 3,
-   "locations": [
-    "Blue Heron Park",
-    "Great Kills Park",
-    "Staten Island Museum at Snug Harbor"
-   ],
-   "types": [
-    "Event"
-   ],
-   "status": 200,
-   "error": null,
-   "mode": "listing",
-   "prefix": null,
-   "links": 0,
-   "lat": 40.6445211,
-   "lon": -74.1027489,
    "borough": "Staten Island",
    "skip": true,
    "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
@@ -536,7 +535,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 35,
+   "links": 33,
    "lat": 40.6443066,
    "lon": -74.1017627,
    "borough": "Staten Island",
@@ -624,7 +623,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 121,
+   "links": 119,
    "lat": 40.7473981,
    "lon": -73.9922667,
    "borough": "Manhattan",
@@ -642,7 +641,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/exhibitions",
-   "links": 34,
+   "links": 33,
    "lat": 40.7220357,
    "lon": -73.9920403,
    "borough": "Manhattan",
@@ -746,7 +745,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 9,
+   "links": 8,
    "lat": 40.6947588,
    "lon": -73.9614259,
    "borough": "Brooklyn"
@@ -762,7 +761,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/program",
-   "links": 41,
+   "links": 38,
    "lat": 40.7273136,
    "lon": -73.951608,
    "borough": "Brooklyn",
@@ -868,7 +867,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 31,
+   "links": 46,
    "lat": 40.7159355,
    "lon": -73.9964993,
    "borough": "Manhattan",
@@ -922,7 +921,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/workshops",
-   "links": 31,
+   "links": 30,
    "lat": null,
    "lon": null,
    "borough": null,
@@ -958,7 +957,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 11,
+   "links": 6,
    "lat": 40.739633,
    "lon": -74.0089385,
    "borough": "Manhattan"

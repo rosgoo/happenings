@@ -1,7 +1,7 @@
 {
  "city": "nyc",
  "place": "nyc",
- "generated_at": "2026-12-04T06:53:07.199738+00:00",
+ "generated_at": "2026-12-07T22:05:06.583757+00:00",
  "calendars": [
   {
    "id": "cal-61Cv6COs4g9GKw7",
@@ -570,6 +570,14 @@
    "total": 7,
    "upcoming": 5,
    "checked_at": "2026-11-23T20:29:36.764058+00:00"
+  },
+  {
+   "id": "cal-wvo2gMKzQqH62hF",
+   "name": "Personal",
+   "ok": true,
+   "total": 223,
+   "upcoming": 5,
+   "checked_at": "2026-12-07T22:04:59.562042+00:00"
   },
   {
    "id": "cal-H1FY60pnZtchaf4",
@@ -3394,6 +3402,86 @@
    "total": 58,
    "upcoming": 1,
    "checked_at": "2026-12-04T06:53:07.199714+00:00"
+  },
+  {
+   "id": "cal-DRFuSXYbdN0gzGJ",
+   "name": "Fiercely Striving",
+   "ok": true,
+   "total": 9,
+   "upcoming": 1,
+   "checked_at": "2026-12-07T22:04:51.760267+00:00"
+  },
+  {
+   "id": "cal-iR0OE3qOLw1cwzn",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-07T22:04:53.227821+00:00"
+  },
+  {
+   "id": "cal-IS0wmeg4we7wiPa",
+   "name": "Civic Tech'ish NYC",
+   "ok": true,
+   "total": 9,
+   "upcoming": 1,
+   "checked_at": "2026-12-07T22:04:54.567290+00:00"
+  },
+  {
+   "id": "cal-rwetfZ9vCsUJckv",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-07T22:04:56.049619+00:00"
+  },
+  {
+   "id": "cal-OAgyCR3l85qD87a",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-07T22:04:57.546753+00:00"
+  },
+  {
+   "id": "cal-1kO0KnU1Bq4UNEV",
+   "name": "Red Barn Creamery",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-07T22:05:00.536327+00:00"
+  },
+  {
+   "id": "cal-hUwS6ZN57BrZgEa",
+   "name": "Swissnex in New York",
+   "ok": true,
+   "total": 14,
+   "upcoming": 1,
+   "checked_at": "2026-12-07T22:05:02.100274+00:00"
+  },
+  {
+   "id": "cal-gYC90xsJn0bOHTS",
+   "name": "sudocute",
+   "ok": true,
+   "total": 13,
+   "upcoming": 1,
+   "checked_at": "2026-12-07T22:05:03.571758+00:00"
+  },
+  {
+   "id": "cal-pR21zCDD25NHvqm",
+   "name": "The GTM Engineer Lab Calendar",
+   "ok": true,
+   "total": 15,
+   "upcoming": 1,
+   "checked_at": "2026-12-07T22:05:05.232336+00:00"
+  },
+  {
+   "id": "cal-YwxNMzyGfFIsvhC",
+   "name": "Mutiny",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-07T22:05:06.583730+00:00"
   }
  ]
 }
