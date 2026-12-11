@@ -16,7 +16,7 @@
   "than inheriting one point per host -- which is what lets a club with",
   "three rooms place all three correctly."
  ],
- "generated_at": "2026-12-07T22:16:38.551783+00:00",
+ "generated_at": "2026-12-11T02:08:23.017606+00:00",
  "city": "nyc",
  "source": "jsonld.py",
  "min_events": 2,
@@ -25,7 +25,7 @@
    "host": "newyorkcomedyclub.com",
    "name": "New York Comedy Club",
    "url": "https://newyorkcomedyclub.com/calendar",
-   "events": 232,
+   "events": 234,
    "locations": [
     "New York Comedy Club",
     "New York Comedy Club Upper West Side",
@@ -47,7 +47,7 @@
    "host": "thetinycupboard.com",
    "name": "The Tiny Cupboard",
    "url": "https://www.thetinycupboard.com/calendar",
-   "events": 105,
+   "events": 109,
    "locations": [
     "The Tiny Cupboard"
    ],
@@ -229,8 +229,7 @@
    "url": "https://societyillustrators.org/events/",
    "events": 6,
    "locations": [
-    "At the Society",
-    "Zoom"
+    "At the Society"
    ],
    "types": [
     "Event"
@@ -252,10 +251,10 @@
    "url": "https://www.newyorkcitytheatre.com/shows",
    "events": 6,
    "locations": [
+    "Citi Field",
     "David H Koch Theater",
+    "Madison Square Garden",
     "MetLife Stadium",
-    "Nederlander Theater",
-    "Perelman Performing Arts Center",
     "Radio City Music Hall",
     "Richard Rodgers Theater"
    ],
@@ -301,7 +300,7 @@
    "host": "mvhm.org",
    "name": "Mount Vernon Hotel Museum",
    "url": "https://mvhm.org/events/",
-   "events": 5,
+   "events": 4,
    "locations": [
     "Mount Vernon Hotel Museum &amp; Garden"
    ],
@@ -535,7 +534,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 33,
+   "links": 36,
    "lat": 40.6443066,
    "lon": -74.1017627,
    "borough": "Staten Island",
@@ -553,7 +552,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/programs",
-   "links": 4,
+   "links": 3,
    "lat": 40.70575,
    "lon": -74.017691,
    "borough": "Manhattan"
@@ -623,7 +622,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 119,
+   "links": 116,
    "lat": 40.7473981,
    "lon": -73.9922667,
    "borough": "Manhattan",
@@ -659,7 +658,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 159,
+   "links": 152,
    "lat": 40.6924111,
    "lon": -73.9275164,
    "borough": "Brooklyn",
@@ -695,7 +694,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/event",
-   "links": 2,
+   "links": 3,
    "lat": 40.810129,
    "lon": -73.9498627,
    "borough": "Manhattan"
@@ -745,7 +744,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 8,
+   "links": 7,
    "lat": 40.6947588,
    "lon": -73.9614259,
    "borough": "Brooklyn"
@@ -761,7 +760,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/program",
-   "links": 38,
+   "links": 43,
    "lat": 40.7273136,
    "lon": -73.951608,
    "borough": "Brooklyn",
@@ -867,7 +866,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 46,
+   "links": 43,
    "lat": 40.7159355,
    "lon": -73.9964993,
    "borough": "Manhattan",
@@ -957,7 +956,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 6,
+   "links": 9,
    "lat": 40.739633,
    "lon": -74.0089385,
    "borough": "Manhattan"

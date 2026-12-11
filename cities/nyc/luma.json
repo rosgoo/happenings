@@ -1,7 +1,7 @@
 {
  "city": "nyc",
  "place": "nyc",
- "generated_at": "2026-12-07T22:05:06.583757+00:00",
+ "generated_at": "2026-12-11T01:57:07.873441+00:00",
  "calendars": [
   {
    "id": "cal-61Cv6COs4g9GKw7",
@@ -210,6 +210,14 @@
    "total": 53,
    "upcoming": 10,
    "checked_at": "2026-12-04T06:52:55.113188+00:00"
+  },
+  {
+   "id": "cal-Sc85BAZzQ7GZiZE",
+   "name": "Accent Is A Superpower (online & offline events)",
+   "ok": true,
+   "total": 274,
+   "upcoming": 10,
+   "checked_at": "2026-12-11T01:57:06.366479+00:00"
   },
   {
    "id": "cal-qbsfYMOG654KgPf",
@@ -1514,6 +1522,22 @@
    "total": 3,
    "upcoming": 2,
    "checked_at": "2026-12-04T06:53:04.062275+00:00"
+  },
+  {
+   "id": "cal-FEqOL3i9HGnaodd",
+   "name": "Personal",
+   "ok": true,
+   "total": 10,
+   "upcoming": 2,
+   "checked_at": "2026-12-11T01:56:58.935383+00:00"
+  },
+  {
+   "id": "cal-yNFoyzAluDUez9N",
+   "name": "Deel Startup Club",
+   "ok": true,
+   "total": 13,
+   "upcoming": 2,
+   "checked_at": "2026-12-11T01:57:00.364257+00:00"
   },
   {
    "id": "cal-7vvbL2BqUXZ74hj",
@@ -3482,6 +3506,94 @@
    "total": 1,
    "upcoming": 1,
    "checked_at": "2026-12-07T22:05:06.583730+00:00"
+  },
+  {
+   "id": "cal-JN0O1OsUbxhoB7y",
+   "name": "Personal",
+   "ok": true,
+   "total": 5,
+   "upcoming": 1,
+   "checked_at": "2026-12-11T01:56:48.506652+00:00"
+  },
+  {
+   "id": "cal-mHX2htGxvF3huLA",
+   "name": "Chalk Back",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-11T01:56:49.866381+00:00"
+  },
+  {
+   "id": "cal-RMRuWD6gzUZEYho",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-11T01:56:51.412114+00:00"
+  },
+  {
+   "id": "cal-9s0FbFOlJV7OGKb",
+   "name": "Personal",
+   "ok": true,
+   "total": 26,
+   "upcoming": 1,
+   "checked_at": "2026-12-11T01:56:53.094027+00:00"
+  },
+  {
+   "id": "cal-4l5vDn2idFVH0Ch",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-11T01:56:54.350586+00:00"
+  },
+  {
+   "id": "cal-qMAqOyfxsjAORik",
+   "name": "Personal",
+   "ok": true,
+   "total": 2,
+   "upcoming": 1,
+   "checked_at": "2026-12-11T01:56:56.109035+00:00"
+  },
+  {
+   "id": "cal-yvA1wvM5KN3wqUa",
+   "name": "SPECS Intelligence",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-11T01:56:57.370271+00:00"
+  },
+  {
+   "id": "cal-NBpPl6uQ6KaDv8n",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-11T01:57:01.857429+00:00"
+  },
+  {
+   "id": "cal-pgO2EFclq03mzP7",
+   "name": "Personal",
+   "ok": true,
+   "total": 2,
+   "upcoming": 1,
+   "checked_at": "2026-12-11T01:57:03.380602+00:00"
+  },
+  {
+   "id": "cal-1MJhp2IjW0DVu5P",
+   "name": "alcove",
+   "ok": true,
+   "total": 18,
+   "upcoming": 1,
+   "checked_at": "2026-12-11T01:57:04.857909+00:00"
+  },
+  {
+   "id": "cal-CuB5tR7SpBsW6tF",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-11T01:57:07.873415+00:00"
   }
  ]
 }
