@@ -1,7 +1,7 @@
 {
  "city": "nyc",
  "place": "nyc",
- "generated_at": "2026-12-11T01:57:07.873441+00:00",
+ "generated_at": "2026-12-15T05:34:40.896188+00:00",
  "calendars": [
   {
    "id": "cal-61Cv6COs4g9GKw7",
@@ -1538,6 +1538,30 @@
    "total": 13,
    "upcoming": 2,
    "checked_at": "2026-12-11T01:57:00.364257+00:00"
+  },
+  {
+   "id": "cal-Qbu9oiqpKxRtwHu",
+   "name": "Farm.One",
+   "ok": true,
+   "total": 22,
+   "upcoming": 2,
+   "checked_at": "2026-12-15T05:34:28.993754+00:00"
+  },
+  {
+   "id": "cal-v0NBtAknV4Ogv8L",
+   "name": "Anyscale",
+   "ok": true,
+   "total": 35,
+   "upcoming": 2,
+   "checked_at": "2026-12-15T05:34:33.206410+00:00"
+  },
+  {
+   "id": "cal-ieqlrTLyZf1Xa1S",
+   "name": "AI Socratic NY",
+   "ok": true,
+   "total": 45,
+   "upcoming": 2,
+   "checked_at": "2026-12-15T05:34:39.410479+00:00"
   },
   {
    "id": "cal-7vvbL2BqUXZ74hj",
@@ -3594,6 +3618,70 @@
    "total": 1,
    "upcoming": 1,
    "checked_at": "2026-12-11T01:57:07.873415+00:00"
+  },
+  {
+   "id": "cal-f3hlL4Fri4BrfUK",
+   "name": "Personal",
+   "ok": true,
+   "total": 2,
+   "upcoming": 1,
+   "checked_at": "2026-12-15T05:34:25.844244+00:00"
+  },
+  {
+   "id": "cal-0xeMoglIdtbaqJF",
+   "name": "Lattice Partners",
+   "ok": true,
+   "total": 2,
+   "upcoming": 1,
+   "checked_at": "2026-12-15T05:34:27.217250+00:00"
+  },
+  {
+   "id": "cal-03AglFq4UwSbxch",
+   "name": "Rookie Move",
+   "ok": true,
+   "total": 14,
+   "upcoming": 1,
+   "checked_at": "2026-12-15T05:34:30.263292+00:00"
+  },
+  {
+   "id": "cal-TaoyGZw8NZ0EItH",
+   "name": "M31 Capital",
+   "ok": true,
+   "total": 15,
+   "upcoming": 1,
+   "checked_at": "2026-12-15T05:34:31.758028+00:00"
+  },
+  {
+   "id": "cal-FQ5UfuMTjHOXmAk",
+   "name": "SuperDial",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-15T05:34:34.692352+00:00"
+  },
+  {
+   "id": "cal-PZ1SpwRWQIBniQQ",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-15T05:34:36.210165+00:00"
+  },
+  {
+   "id": "cal-pjLWe4MB6JYHP4G",
+   "name": "Plural",
+   "ok": true,
+   "total": 22,
+   "upcoming": 1,
+   "checked_at": "2026-12-15T05:34:37.780839+00:00"
+  },
+  {
+   "id": "cal-rA6TIGeGuCcBmNm",
+   "name": "Personal",
+   "ok": true,
+   "total": 27,
+   "upcoming": 1,
+   "checked_at": "2026-12-15T05:34:40.896163+00:00"
   }
  ]
 }
