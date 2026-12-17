@@ -16,7 +16,7 @@
   "than inheriting one point per host -- which is what lets a club with",
   "three rooms place all three correctly."
  ],
- "generated_at": "2026-12-15T05:46:19.877738+00:00",
+ "generated_at": "2026-12-17T15:32:21.703612+00:00",
  "city": "nyc",
  "source": "jsonld.py",
  "min_events": 2,
@@ -181,7 +181,7 @@
    "host": "www.statenislandmuseum.org",
    "name": "Staten Island Museum",
    "url": "https://www.statenislandmuseum.org/events",
-   "events": 8,
+   "events": 7,
    "locations": [
     "Great Kills Park"
    ],
@@ -274,6 +274,28 @@
    "why": "Not a venue calendar. Every event names another room -- Palace Theater, Beacon Theater -- and links to newyorkcitytheatre.com, so this is an aggregator republishing other people's listings under a theatre's domain. Good markup is not evidence that a page is about the site serving it."
   },
   {
+   "host": "mvhm.org",
+   "name": "Mount Vernon Hotel Museum",
+   "url": "https://mvhm.org/events/",
+   "events": 4,
+   "locations": [
+    "Mount Vernon Hotel Museum &amp; Garden"
+   ],
+   "types": [
+    "Event"
+   ],
+   "status": 200,
+   "error": null,
+   "mode": "listing",
+   "prefix": null,
+   "links": 0,
+   "lat": 40.7605217,
+   "lon": -73.9597128,
+   "borough": "Manhattan",
+   "skip": true,
+   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
+  },
+  {
    "host": "lighthousemuseum.org",
    "name": "National Lighthouse Museum",
    "url": "https://lighthousemuseum.org/events/",
@@ -292,28 +314,6 @@
    "lat": 40.6407356,
    "lon": -74.0734107,
    "borough": "Staten Island",
-   "skip": true,
-   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
-  },
-  {
-   "host": "mvhm.org",
-   "name": "Mount Vernon Hotel Museum",
-   "url": "https://mvhm.org/events/",
-   "events": 3,
-   "locations": [
-    "Mount Vernon Hotel Museum &amp; Garden"
-   ],
-   "types": [
-    "Event"
-   ],
-   "status": 200,
-   "error": null,
-   "mode": "listing",
-   "prefix": null,
-   "links": 0,
-   "lat": 40.7605217,
-   "lon": -73.9597128,
-   "borough": "Manhattan",
    "skip": true,
    "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
   },
@@ -551,7 +551,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/programs",
-   "links": 3,
+   "links": 2,
    "lat": 40.70575,
    "lon": -74.017691,
    "borough": "Manhattan"
@@ -621,7 +621,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 128,
+   "links": 127,
    "lat": 40.7473981,
    "lon": -73.9922667,
    "borough": "Manhattan",
@@ -657,7 +657,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 150,
+   "links": 151,
    "lat": 40.6924111,
    "lon": -73.9275164,
    "borough": "Brooklyn",
@@ -743,7 +743,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 6,
+   "links": 5,
    "lat": 40.6947588,
    "lon": -73.9614259,
    "borough": "Brooklyn"
@@ -759,7 +759,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/program",
-   "links": 38,
+   "links": 40,
    "lat": 40.7273136,
    "lon": -73.951608,
    "borough": "Brooklyn",
@@ -865,7 +865,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 43,
+   "links": 40,
    "lat": 40.7159355,
    "lon": -73.9964993,
    "borough": "Manhattan",
@@ -955,7 +955,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 6,
+   "links": 8,
    "lat": 40.739633,
    "lon": -74.0089385,
    "borough": "Manhattan"

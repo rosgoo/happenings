@@ -1,7 +1,7 @@
 {
  "city": "nyc",
  "place": "nyc",
- "generated_at": "2026-12-15T05:34:40.896188+00:00",
+ "generated_at": "2026-12-17T15:20:18.735973+00:00",
  "calendars": [
   {
    "id": "cal-61Cv6COs4g9GKw7",
@@ -1562,6 +1562,30 @@
    "total": 45,
    "upcoming": 2,
    "checked_at": "2026-12-15T05:34:39.410479+00:00"
+  },
+  {
+   "id": "cal-PcCUs2VNmNzlZMs",
+   "name": "Niural AI's Event Calendar",
+   "ok": true,
+   "total": 38,
+   "upcoming": 2,
+   "checked_at": "2026-12-17T15:20:08.343112+00:00"
+  },
+  {
+   "id": "cal-0I3v9geo0jgrJSd",
+   "name": "Letters from the Table",
+   "ok": true,
+   "total": 29,
+   "upcoming": 2,
+   "checked_at": "2026-12-17T15:20:11.292102+00:00"
+  },
+  {
+   "id": "cal-hatag5AeBwmLEJ4",
+   "name": "ARC",
+   "ok": true,
+   "total": 6,
+   "upcoming": 2,
+   "checked_at": "2026-12-17T15:20:12.769402+00:00"
   },
   {
    "id": "cal-7vvbL2BqUXZ74hj",
@@ -3682,6 +3706,70 @@
    "total": 27,
    "upcoming": 1,
    "checked_at": "2026-12-15T05:34:40.896163+00:00"
+  },
+  {
+   "id": "cal-GhcoBKfH4Kyp0Ul",
+   "name": "New York Business Fellowship",
+   "ok": true,
+   "total": 16,
+   "upcoming": 1,
+   "checked_at": "2026-12-17T15:20:03.948131+00:00"
+  },
+  {
+   "id": "cal-tBOSmnsBzW0kTrf",
+   "name": "raid",
+   "ok": true,
+   "total": 11,
+   "upcoming": 1,
+   "checked_at": "2026-12-17T15:20:05.458521+00:00"
+  },
+  {
+   "id": "cal-QLESux3uqs91pcp",
+   "name": "Brex Startups Events",
+   "ok": true,
+   "total": 166,
+   "upcoming": 1,
+   "checked_at": "2026-12-17T15:20:07.415443+00:00"
+  },
+  {
+   "id": "cal-v4p3UDS9vapSpcH",
+   "name": "Personal",
+   "ok": true,
+   "total": 2,
+   "upcoming": 1,
+   "checked_at": "2026-12-17T15:20:09.771224+00:00"
+  },
+  {
+   "id": "cal-RBO9ai1QEociRyr",
+   "name": "Personal",
+   "ok": true,
+   "total": 4,
+   "upcoming": 1,
+   "checked_at": "2026-12-17T15:20:14.290910+00:00"
+  },
+  {
+   "id": "cal-JgaIIz7zqAVSF6B",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-17T15:20:15.731752+00:00"
+  },
+  {
+   "id": "cal-5fr3zdJtqCelQUT",
+   "name": "Suno",
+   "ok": true,
+   "total": 2,
+   "upcoming": 1,
+   "checked_at": "2026-12-17T15:20:17.418060+00:00"
+  },
+  {
+   "id": "cal-czFMU6ux7b6Cphf",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-17T15:20:18.735945+00:00"
   }
  ]
 }
