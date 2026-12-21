@@ -1,7 +1,7 @@
 {
  "city": "nyc",
  "place": "nyc",
- "generated_at": "2026-12-17T15:20:18.735973+00:00",
+ "generated_at": "2026-12-21T18:09:57.066618+00:00",
  "calendars": [
   {
    "id": "cal-61Cv6COs4g9GKw7",
@@ -1028,6 +1028,22 @@
    "checked_at": "2026-12-02T04:17:46.311590+00:00"
   },
   {
+   "id": "cal-T0ZnxFsVrCEsuVa",
+   "name": "CDA Events",
+   "ok": true,
+   "total": 4,
+   "upcoming": 3,
+   "checked_at": "2026-12-21T18:09:42.060215+00:00"
+  },
+  {
+   "id": "cal-SwGpdqRUWoYbssC",
+   "name": "Shoplift",
+   "ok": true,
+   "total": 45,
+   "upcoming": 3,
+   "checked_at": "2026-12-21T18:09:57.066594+00:00"
+  },
+  {
    "id": "cal-8x55tE86VtAD07z",
    "name": "Supabase Community Events",
    "ok": true,
@@ -1586,6 +1602,14 @@
    "total": 6,
    "upcoming": 2,
    "checked_at": "2026-12-17T15:20:12.769402+00:00"
+  },
+  {
+   "id": "cal-OCd6Jj7gb3WH7Qk",
+   "name": "Personal",
+   "ok": true,
+   "total": 9,
+   "upcoming": 2,
+   "checked_at": "2026-12-21T18:09:52.585814+00:00"
   },
   {
    "id": "cal-7vvbL2BqUXZ74hj",
@@ -3770,6 +3794,70 @@
    "total": 1,
    "upcoming": 1,
    "checked_at": "2026-12-17T15:20:18.735945+00:00"
+  },
+  {
+   "id": "cal-dQ5EN774jfjGhmX",
+   "name": "Personal",
+   "ok": true,
+   "total": 2,
+   "upcoming": 1,
+   "checked_at": "2026-12-21T18:09:43.896886+00:00"
+  },
+  {
+   "id": "cal-o14SiSsFxTmfZkV",
+   "name": "Informationbanker FinTech & AI Networking Walks",
+   "ok": true,
+   "total": 53,
+   "upcoming": 1,
+   "checked_at": "2026-12-21T18:09:45.058153+00:00"
+  },
+  {
+   "id": "cal-RAYTWOx02vc4k2k",
+   "name": "UCNY Alumni Alliance",
+   "ok": true,
+   "total": 10,
+   "upcoming": 1,
+   "checked_at": "2026-12-21T18:09:46.577389+00:00"
+  },
+  {
+   "id": "cal-mhTAtP6UncUKmnb",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-21T18:09:48.067340+00:00"
+  },
+  {
+   "id": "cal-EcHAS3d0NWm75J3",
+   "name": "Garden of Memory",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-21T18:09:49.547896+00:00"
+  },
+  {
+   "id": "cal-WChVu9kQrYaMRDM",
+   "name": "Personal",
+   "ok": true,
+   "total": 16,
+   "upcoming": 1,
+   "checked_at": "2026-12-21T18:09:51.099687+00:00"
+  },
+  {
+   "id": "cal-nP8cdS71jgelsaa",
+   "name": "NVIDIA",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-21T18:09:54.047760+00:00"
+  },
+  {
+   "id": "cal-5Cs41AFZEARl4lK",
+   "name": "Brits in Tech",
+   "ok": true,
+   "total": 42,
+   "upcoming": 1,
+   "checked_at": "2026-12-21T18:09:55.667540+00:00"
   }
  ]
 }

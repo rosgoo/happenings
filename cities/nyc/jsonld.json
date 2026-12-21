@@ -16,7 +16,7 @@
   "than inheriting one point per host -- which is what lets a club with",
   "three rooms place all three correctly."
  ],
- "generated_at": "2026-12-17T15:32:21.703612+00:00",
+ "generated_at": "2026-12-21T18:21:56.164728+00:00",
  "city": "nyc",
  "source": "jsonld.py",
  "min_events": 2,
@@ -47,7 +47,7 @@
    "host": "thetinycupboard.com",
    "name": "The Tiny Cupboard",
    "url": "https://www.thetinycupboard.com/calendar",
-   "events": 109,
+   "events": 107,
    "locations": [
     "The Tiny Cupboard"
    ],
@@ -158,9 +158,9 @@
    "url": "https://cityparksfoundation.org/calendar",
    "events": 10,
    "locations": [
-    "Bronx",
     "Brooklyn",
     "Manhattan",
+    "Queens",
     "Staten Island"
    ],
    "types": [
@@ -321,46 +321,23 @@
    "host": "historichousetrust.org",
    "name": "Lewis Howard Latimer House Museum",
    "url": "https://historichousetrust.org/events/",
-   "events": 2,
+   "events": 1,
    "locations": [
-    "Historic Richmond Town",
-    "King Manor Museum"
+    "Historic Richmond Town"
    ],
    "types": [
     "Event"
    ],
    "status": 200,
    "error": null,
-   "mode": "listing",
-   "prefix": null,
-   "links": 0,
+   "mode": "detail",
+   "prefix": "/events",
+   "links": 4,
    "lat": 40.7660962,
    "lon": -73.829377,
    "borough": "Queens",
    "skip": true,
    "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
-  },
-  {
-   "host": "www.hobokenmuseum.org",
-   "name": "Hoboken Fire Department Museum",
-   "url": "https://hobokenmuseum.org/events/",
-   "events": 2,
-   "locations": [
-    "Hoboken Historical Museum"
-   ],
-   "types": [
-    "Event"
-   ],
-   "status": 200,
-   "error": null,
-   "mode": "listing",
-   "prefix": null,
-   "links": 0,
-   "lat": 40.739273,
-   "lon": -74.0309564,
-   "borough": null,
-   "skip": true,
-   "why": "Hoboken, New Jersey. The census swept a bounding box; normalize would reject every row as outside nyc, so the honest place to stop is before the request."
   },
   {
    "host": "waterfrontmuseum.org",
@@ -533,7 +510,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 39,
+   "links": 38,
    "lat": 40.6443066,
    "lon": -74.1017627,
    "borough": "Staten Island",
@@ -551,7 +528,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/programs",
-   "links": 2,
+   "links": 3,
    "lat": 40.70575,
    "lon": -74.017691,
    "borough": "Manhattan"
@@ -621,7 +598,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 127,
+   "links": 123,
    "lat": 40.7473981,
    "lon": -73.9922667,
    "borough": "Manhattan",
@@ -657,7 +634,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 151,
+   "links": 149,
    "lat": 40.6924111,
    "lon": -73.9275164,
    "borough": "Brooklyn",
@@ -693,7 +670,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/event",
-   "links": 5,
+   "links": 7,
    "lat": 40.810129,
    "lon": -73.9498627,
    "borough": "Manhattan"
@@ -743,7 +720,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 5,
+   "links": 4,
    "lat": 40.6947588,
    "lon": -73.9614259,
    "borough": "Brooklyn"
@@ -799,6 +776,24 @@
    "lat": 40.7610844,
    "lon": -73.9226348,
    "borough": "Queens"
+  },
+  {
+   "host": "www.hobokenmuseum.org",
+   "name": "Hoboken Fire Department Museum",
+   "url": "https://hobokenmuseum.org/events/",
+   "events": 0,
+   "locations": [],
+   "types": [],
+   "status": 200,
+   "error": null,
+   "mode": "detail",
+   "prefix": "/event",
+   "links": 3,
+   "lat": 40.739273,
+   "lon": -74.0309564,
+   "borough": null,
+   "skip": true,
+   "why": "Hoboken, New Jersey. The census swept a bounding box; normalize would reject every row as outside nyc, so the honest place to stop is before the request."
   },
   {
    "host": "www.kingmanor.org",
@@ -865,7 +860,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 40,
+   "links": 39,
    "lat": 40.7159355,
    "lon": -73.9964993,
    "borough": "Manhattan",
@@ -955,7 +950,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 8,
+   "links": 6,
    "lat": 40.739633,
    "lon": -74.0089385,
    "borough": "Manhattan"
