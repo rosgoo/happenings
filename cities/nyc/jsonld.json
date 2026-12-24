@@ -16,7 +16,7 @@
   "than inheriting one point per host -- which is what lets a club with",
   "three rooms place all three correctly."
  ],
- "generated_at": "2026-12-21T18:21:56.164728+00:00",
+ "generated_at": "2026-12-24T16:06:03.150826+00:00",
  "city": "nyc",
  "source": "jsonld.py",
  "min_events": 2,
@@ -47,7 +47,7 @@
    "host": "thetinycupboard.com",
    "name": "The Tiny Cupboard",
    "url": "https://www.thetinycupboard.com/calendar",
-   "events": 107,
+   "events": 105,
    "locations": [
     "The Tiny Cupboard"
    ],
@@ -299,8 +299,9 @@
    "host": "lighthousemuseum.org",
    "name": "National Lighthouse Museum",
    "url": "https://lighthousemuseum.org/events/",
-   "events": 3,
+   "events": 2,
    "locations": [
+    "Kills Boro Brewing Company",
     "National Lighthouse Museum"
    ],
    "types": [
@@ -510,7 +511,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 38,
+   "links": 40,
    "lat": 40.6443066,
    "lon": -74.1017627,
    "borough": "Staten Island",
@@ -598,7 +599,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 123,
+   "links": 124,
    "lat": 40.7473981,
    "lon": -73.9922667,
    "borough": "Manhattan",
@@ -634,7 +635,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 149,
+   "links": 150,
    "lat": 40.6924111,
    "lon": -73.9275164,
    "borough": "Brooklyn",
@@ -736,7 +737,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/program",
-   "links": 40,
+   "links": 44,
    "lat": 40.7273136,
    "lon": -73.951608,
    "borough": "Brooklyn",
@@ -860,7 +861,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 39,
+   "links": 38,
    "lat": 40.7159355,
    "lon": -73.9964993,
    "borough": "Manhattan",
@@ -950,7 +951,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 6,
+   "links": 5,
    "lat": 40.739633,
    "lon": -74.0089385,
    "borough": "Manhattan"

@@ -1,7 +1,7 @@
 {
  "city": "nyc",
  "place": "nyc",
- "generated_at": "2026-12-21T18:09:57.066618+00:00",
+ "generated_at": "2026-12-24T15:53:45.822541+00:00",
  "calendars": [
   {
    "id": "cal-61Cv6COs4g9GKw7",
@@ -3858,6 +3858,30 @@
    "total": 42,
    "upcoming": 1,
    "checked_at": "2026-12-21T18:09:55.667540+00:00"
+  },
+  {
+   "id": "cal-PpvAHKzf0hHXDeh",
+   "name": "The Board Meeting",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-24T15:53:43.022419+00:00"
+  },
+  {
+   "id": "cal-9FMu0wGAOI8ZSLJ",
+   "name": "AIN",
+   "ok": true,
+   "total": 2,
+   "upcoming": 1,
+   "checked_at": "2026-12-24T15:53:44.336185+00:00"
+  },
+  {
+   "id": "cal-sP6wchZtlN49okF",
+   "name": "Personal",
+   "ok": true,
+   "total": 3,
+   "upcoming": 1,
+   "checked_at": "2026-12-24T15:53:45.822514+00:00"
   }
  ]
 }
