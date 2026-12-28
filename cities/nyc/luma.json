@@ -1,7 +1,7 @@
 {
  "city": "nyc",
  "place": "nyc",
- "generated_at": "2026-12-24T15:53:45.822541+00:00",
+ "generated_at": "2026-12-28T19:24:35.717940+00:00",
  "calendars": [
   {
    "id": "cal-61Cv6COs4g9GKw7",
@@ -484,6 +484,14 @@
    "checked_at": "2026-11-12T17:01:47.053354+00:00"
   },
   {
+   "id": "cal-YSnjAPI9GbH5eHG",
+   "name": "Personal",
+   "ok": true,
+   "total": 30,
+   "upcoming": 6,
+   "checked_at": "2026-12-28T19:24:29.697836+00:00"
+  },
+  {
    "id": "cal-2r1Wr2Q80EWW9aM",
    "name": "NYC Running Events Calendar",
    "ok": true,
@@ -586,6 +594,14 @@
    "total": 223,
    "upcoming": 5,
    "checked_at": "2026-12-07T22:04:59.562042+00:00"
+  },
+  {
+   "id": "cal-6b9ikrRSCKBB1qc",
+   "name": "Gadfly Bar Events",
+   "ok": true,
+   "total": 36,
+   "upcoming": 5,
+   "checked_at": "2026-12-28T19:24:31.243959+00:00"
   },
   {
    "id": "cal-H1FY60pnZtchaf4",
@@ -1042,6 +1058,14 @@
    "total": 45,
    "upcoming": 3,
    "checked_at": "2026-12-21T18:09:57.066594+00:00"
+  },
+  {
+   "id": "cal-2m2xLKEtIbwMMBc",
+   "name": "Salam Social Club Events",
+   "ok": true,
+   "total": 9,
+   "upcoming": 3,
+   "checked_at": "2026-12-28T19:24:32.682827+00:00"
   },
   {
    "id": "cal-8x55tE86VtAD07z",
@@ -3882,6 +3906,38 @@
    "total": 3,
    "upcoming": 1,
    "checked_at": "2026-12-24T15:53:45.822514+00:00"
+  },
+  {
+   "id": "cal-EA8Y87IPGWWuCYJ",
+   "name": "Personal",
+   "ok": true,
+   "total": 2,
+   "upcoming": 1,
+   "checked_at": "2026-12-28T19:24:26.826853+00:00"
+  },
+  {
+   "id": "cal-ApvzoFqKHdPVFIJ",
+   "name": "The Other Plans",
+   "ok": true,
+   "total": 4,
+   "upcoming": 1,
+   "checked_at": "2026-12-28T19:24:28.148315+00:00"
+  },
+  {
+   "id": "cal-FtQ9wDZqcZqyu9y",
+   "name": "MPR NYC",
+   "ok": true,
+   "total": 2,
+   "upcoming": 1,
+   "checked_at": "2026-12-28T19:24:34.144927+00:00"
+  },
+  {
+   "id": "cal-4riIweCxQq36p2D",
+   "name": "Rethink the Deal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2026-12-28T19:24:35.717914+00:00"
   }
  ]
 }
