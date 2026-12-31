@@ -1,7 +1,7 @@
 {
  "city": "nyc",
  "place": "nyc",
- "generated_at": "2026-12-28T19:24:35.717940+00:00",
+ "generated_at": "2026-12-31T16:41:42.798626+00:00",
  "calendars": [
   {
    "id": "cal-61Cv6COs4g9GKw7",
@@ -58,6 +58,14 @@
    "total": 267,
    "upcoming": 19,
    "checked_at": "2026-11-05T16:44:34.100175+00:00"
+  },
+  {
+   "id": "cal-63UOFcweB97l2gc",
+   "name": "Codex Community Events",
+   "ok": true,
+   "total": 272,
+   "upcoming": 19,
+   "checked_at": "2026-12-31T16:41:41.855273+00:00"
   },
   {
    "id": "cal-Q8l315UsVMWb6h6",
@@ -3938,6 +3946,14 @@
    "total": 1,
    "upcoming": 1,
    "checked_at": "2026-12-28T19:24:35.717914+00:00"
+  },
+  {
+   "id": "cal-BnGrhoMMPiGL0hP",
+   "name": "Personal",
+   "ok": true,
+   "total": 8,
+   "upcoming": 1,
+   "checked_at": "2026-12-31T16:41:42.798605+00:00"
   }
  ]
 }

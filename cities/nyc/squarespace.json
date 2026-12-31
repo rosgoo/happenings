@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:24:35.812454+00:00",
+ "generated_at": "2026-12-31T16:41:42.908162+00:00",
  "city": "nyc",
  "probed": 120,
  "requests": 549,
@@ -504,7 +504,7 @@
      "url": "https://www.smushgallery.com/calendar?format=json",
      "title": "Calendar",
      "collection_id": "62f676504a05270d48a93255",
-     "upcoming": 33,
+     "upcoming": 61,
      "past": 30
     }
    ],
@@ -698,7 +698,7 @@
      "url": "https://www.filmnoircinema.com/program?format=json",
      "title": "Program",
      "collection_id": "58dc341f2e69cf921e5f1b56",
-     "upcoming": 14,
+     "upcoming": 10,
      "past": 30
     }
    ],
@@ -975,7 +975,7 @@
      "url": "https://www.os-nyc.com/events?format=json",
      "title": "EVENTS",
      "collection_id": "6220ef3adf8c823174cf8c63",
-     "upcoming": 5,
+     "upcoming": 2,
      "past": 30
     }
    ],
