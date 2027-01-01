@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:41:42.908162+00:00",
+ "generated_at": "2027-01-01T15:44:39.663316+00:00",
  "city": "nyc",
  "probed": 120,
  "requests": 549,
@@ -187,7 +187,7 @@
      "url": "https://440gallery.com/new-events?format=json",
      "title": "Events",
      "collection_id": "554d4368e4b09c38677f8e44",
-     "upcoming": 4,
+     "upcoming": 5,
      "past": 30
     }
    ],
@@ -975,7 +975,7 @@
      "url": "https://www.os-nyc.com/events?format=json",
      "title": "EVENTS",
      "collection_id": "6220ef3adf8c823174cf8c63",
-     "upcoming": 2,
+     "upcoming": 1,
      "past": 30
     }
    ],

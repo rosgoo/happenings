@@ -16,7 +16,7 @@
   "than inheriting one point per host -- which is what lets a club with",
   "three rooms place all three correctly."
  ],
- "generated_at": "2026-12-31T16:53:15.926140+00:00",
+ "generated_at": "2027-01-01T15:56:06.667284+00:00",
  "city": "nyc",
  "source": "jsonld.py",
  "min_events": 2,
@@ -25,7 +25,7 @@
    "host": "newyorkcomedyclub.com",
    "name": "New York Comedy Club",
    "url": "https://newyorkcomedyclub.com/calendar",
-   "events": 231,
+   "events": 195,
    "locations": [
     "New York Comedy Club",
     "New York Comedy Club Upper West Side",
@@ -47,7 +47,7 @@
    "host": "thetinycupboard.com",
    "name": "The Tiny Cupboard",
    "url": "https://www.thetinycupboard.com/calendar",
-   "events": 106,
+   "events": 140,
    "locations": [
     "The Tiny Cupboard"
    ],
@@ -316,28 +316,6 @@
    "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
   },
   {
-   "host": "historichousetrust.org",
-   "name": "Lewis Howard Latimer House Museum",
-   "url": "https://historichousetrust.org/events/",
-   "events": 1,
-   "locations": [
-    "Historic Richmond Town"
-   ],
-   "types": [
-    "Event"
-   ],
-   "status": 200,
-   "error": null,
-   "mode": "detail",
-   "prefix": "/events",
-   "links": 4,
-   "lat": 40.7660962,
-   "lon": -73.829377,
-   "borough": "Queens",
-   "skip": true,
-   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
-  },
-  {
    "host": "waterfrontmuseum.org",
    "name": "The Waterfront Museum",
    "url": "https://waterfrontmuseum.org/event/four-paintings/",
@@ -462,6 +440,24 @@
    "borough": "Queens",
    "skip": true,
    "why": "Already fetched as a Squarespace collection. One venue, one adapter."
+  },
+  {
+   "host": "historichousetrust.org",
+   "name": "Lewis Howard Latimer House Museum",
+   "url": "https://historichousetrust.org/events/",
+   "events": 0,
+   "locations": [],
+   "types": [],
+   "status": 200,
+   "error": null,
+   "mode": "detail",
+   "prefix": "/events",
+   "links": 4,
+   "lat": 40.7660962,
+   "lon": -73.829377,
+   "borough": "Queens",
+   "skip": true,
+   "why": "Already in cities/nyc/wordpress.json and fetched over tribe. One venue, one adapter: two sources for the same room means two venue records whenever the names differ by a word, and dedup keys on the venue."
   },
   {
    "host": "littleisland.org",
@@ -668,7 +664,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/event",
-   "links": 7,
+   "links": 8,
    "lat": 40.810129,
    "lon": -73.9498627,
    "borough": "Manhattan"
@@ -752,7 +748,7 @@
    "error": null,
    "mode": "detail",
    "prefix": "/events",
-   "links": 1,
+   "links": 0,
    "lat": 40.6089555,
    "lon": -73.7339552,
    "borough": null,
@@ -818,10 +814,10 @@
    "events": 0,
    "locations": [],
    "types": [],
-   "status": null,
-   "error": "TimeoutError: The read operation timed out",
-   "mode": null,
-   "prefix": null,
+   "status": 503,
+   "error": null,
+   "mode": "detail",
+   "prefix": "/events",
    "links": 0,
    "lat": 40.7506815,
    "lon": -74.0038103,

@@ -1,7 +1,7 @@
 {
  "city": "nyc",
  "place": "nyc",
- "generated_at": "2026-12-31T16:41:42.798626+00:00",
+ "generated_at": "2027-01-01T15:44:39.593915+00:00",
  "calendars": [
   {
    "id": "cal-61Cv6COs4g9GKw7",
@@ -98,6 +98,14 @@
    "total": 32,
    "upcoming": 15,
    "checked_at": "2026-08-24T09:26:54.291610+00:00"
+  },
+  {
+   "id": "cal-tJNsvD8ytytyxGJ",
+   "name": "Brooklyn Community Pride Center",
+   "ok": true,
+   "total": 215,
+   "upcoming": 15,
+   "checked_at": "2027-01-01T15:44:35.416141+00:00"
   },
   {
    "id": "cal-l7gcEleWIMCKLbv",
@@ -1642,6 +1650,14 @@
    "total": 9,
    "upcoming": 2,
    "checked_at": "2026-12-21T18:09:52.585814+00:00"
+  },
+  {
+   "id": "cal-4lXjfKECfcs2eoK",
+   "name": "School of Athens",
+   "ok": true,
+   "total": 3,
+   "upcoming": 2,
+   "checked_at": "2027-01-01T15:44:38.036815+00:00"
   },
   {
    "id": "cal-7vvbL2BqUXZ74hj",
@@ -3954,6 +3970,22 @@
    "total": 8,
    "upcoming": 1,
    "checked_at": "2026-12-31T16:41:42.798605+00:00"
+  },
+  {
+   "id": "cal-1E07NqbnTfa2D1o",
+   "name": "Shifu Health",
+   "ok": true,
+   "total": 4,
+   "upcoming": 1,
+   "checked_at": "2027-01-01T15:44:36.513011+00:00"
+  },
+  {
+   "id": "cal-Zz7y7ThdmVqgEbk",
+   "name": "Personal",
+   "ok": true,
+   "total": 1,
+   "upcoming": 1,
+   "checked_at": "2027-01-01T15:44:39.593895+00:00"
   }
  ]
 }

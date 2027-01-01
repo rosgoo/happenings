@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T05:05:45.408400+00:00",
+ "generated_at": "2027-01-01T16:29:22.580980+00:00",
  "city": "nyc",
  "venues": [
   {
@@ -11,20 +11,9 @@
    "borough": "Brooklyn",
    "feed": "tribe",
    "url": "https://www.prospectpark.org/wp-json/tribe/events/v1/events",
-   "events": 529,
+   "events": 477,
    "venue_name": "Prospect Park",
    "why": "Prospect Park Alliance publishes for the whole park; OSM matched its website to Lefferts Historic House, one building inside it. Every event is genuinely in the park, so the park is the venue."
-  },
-  {
-   "host": "www.cmom.org",
-   "name": "Children's Museum of Manhattan",
-   "origin": "https://www.cmom.org",
-   "lat": 40.7858798,
-   "lon": -73.9773343,
-   "borough": "Manhattan",
-   "feed": "tribe",
-   "url": "https://www.cmom.org/wp-json/tribe/events/v1/events",
-   "events": 205
   },
   {
    "host": "waterfrontmuseum.org",
@@ -35,7 +24,18 @@
    "borough": "Brooklyn",
    "feed": "tribe",
    "url": "https://waterfrontmuseum.org/wp-json/tribe/events/v1/events",
-   "events": 205
+   "events": 212
+  },
+  {
+   "host": "www.cmom.org",
+   "name": "Children's Museum of Manhattan",
+   "origin": "https://www.cmom.org",
+   "lat": 40.7858798,
+   "lon": -73.9773343,
+   "borough": "Manhattan",
+   "feed": "tribe",
+   "url": "https://www.cmom.org/wp-json/tribe/events/v1/events",
+   "events": 193
   },
   {
    "host": "stannswarehouse.org",
@@ -46,18 +46,7 @@
    "borough": "Brooklyn",
    "feed": "tribe",
    "url": "https://stannswarehouse.org/wp-json/tribe/events/v1/events",
-   "events": 90
-  },
-  {
-   "host": "posterhouse.org",
-   "name": "Poster House",
-   "origin": "https://posterhouse.org",
-   "lat": 40.7435904,
-   "lon": -73.9933334,
-   "borough": "Manhattan",
-   "feed": "tribe",
-   "url": "https://posterhouse.org/wp-json/tribe/events/v1/events",
-   "events": 63
+   "events": 75
   },
   {
    "host": "www.sichildrensmuseum.org",
@@ -68,29 +57,18 @@
    "borough": "Staten Island",
    "feed": "tribe",
    "url": "https://www.sichildrensmuseum.org/wp-json/tribe/events/v1/events",
-   "events": 52
+   "events": 62
   },
   {
-   "host": "bricktheater.com",
-   "name": "The Brick",
-   "origin": "https://bricktheater.com",
-   "lat": 40.714199,
-   "lon": -73.9497604,
-   "borough": "Brooklyn",
+   "host": "posterhouse.org",
+   "name": "Poster House",
+   "origin": "https://posterhouse.org",
+   "lat": 40.7435904,
+   "lon": -73.9933334,
+   "borough": "Manhattan",
    "feed": "tribe",
-   "url": "https://bricktheater.com/wp-json/tribe/events/v1/events",
-   "events": 51
-  },
-  {
-   "host": "www.nytransitmuseum.org",
-   "name": "New York Transit Museum",
-   "origin": "https://www.nytransitmuseum.org",
-   "lat": 40.6905176,
-   "lon": -73.9899802,
-   "borough": "Brooklyn",
-   "feed": "tribe",
-   "url": "https://www.nytransitmuseum.org/wp-json/tribe/events/v1/events",
-   "events": 47
+   "url": "https://posterhouse.org/wp-json/tribe/events/v1/events",
+   "events": 60
   },
   {
    "host": "www.resobox.com",
@@ -101,64 +79,7 @@
    "borough": "Queens",
    "feed": "tribe",
    "url": "https://www.resobox.com/wp-json/tribe/events/v1/events",
-   "events": 47
-  },
-  {
-   "host": "cityparksfoundation.org",
-   "name": "Rumsey Playfield",
-   "origin": "https://cityparksfoundation.org",
-   "lat": 40.7725851,
-   "lon": -73.9702129,
-   "borough": "Manhattan",
-   "feed": "tribe",
-   "url": "https://cityparksfoundation.org/wp-json/tribe/events/v1/events",
-   "events": 41,
-   "skip": true,
-   "why": "City Parks Foundation programmes citywide -- SummerStage and It's My Park at McKinley, Fort Washington, Sunset, Highbridge, Alley Pond, Hunter's Point. The feed carries no per-event location, so all 113 would inherit one point at Rumsey Playfield in Central Park. Losing them is honest; placing them there is not."
-  },
-  {
-   "host": "societyillustrators.org",
-   "name": "Society of Illustrators",
-   "origin": "https://societyillustrators.org",
-   "lat": 40.7648187,
-   "lon": -73.966827,
-   "borough": "Manhattan",
-   "feed": "tribe",
-   "url": "https://societyillustrators.org/wp-json/tribe/events/v1/events",
-   "events": 33
-  },
-  {
-   "host": "open-source-gallery.org",
-   "name": "Open Source Gallery",
-   "origin": "https://open-source-gallery.org",
-   "lat": 40.6623289,
-   "lon": -73.9892259,
-   "borough": "Brooklyn",
-   "feed": "tribe",
-   "url": "https://open-source-gallery.org/wp-json/tribe/events/v1/events",
-   "events": 21
-  },
-  {
-   "host": "libertyhall.kean.edu",
-   "name": "Liberty Hall Museum",
-   "origin": "https://libertyhall.kean.edu",
-   "lat": 40.6770988,
-   "lon": -74.2267249,
-   "borough": null,
-   "feed": "tribe",
-   "url": "https://libertyhall.kean.edu/wp-json/tribe/events/v1/events",
-   "events": 18
-  },
-  {
-   "host": "here.org",
-   "name": "HERE Arts Center",
-   "origin": "https://here.org",
-   "lat": 40.7250601,
-   "lon": -74.0050764,
-   "borough": "Manhattan",
-   "feed": "ics",
-   "url": "http://here.org/shows?ical=1",
-   "events": 16
+   "events": 50
   },
   {
    "host": "casa-belvedere.org",
@@ -169,7 +90,53 @@
    "borough": "Staten Island",
    "feed": "tribe",
    "url": "https://casa-belvedere.org/wp-json/tribe/events/v1/events",
-   "events": 13
+   "events": 48
+  },
+  {
+   "host": "www.nytransitmuseum.org",
+   "name": "New York Transit Museum",
+   "origin": "https://www.nytransitmuseum.org",
+   "lat": 40.6905176,
+   "lon": -73.9899802,
+   "borough": "Brooklyn",
+   "feed": "tribe",
+   "url": "https://www.nytransitmuseum.org/wp-json/tribe/events/v1/events",
+   "events": 36
+  },
+  {
+   "host": "bricktheater.com",
+   "name": "The Brick",
+   "origin": "https://bricktheater.com",
+   "lat": 40.714199,
+   "lon": -73.9497604,
+   "borough": "Brooklyn",
+   "feed": "tribe",
+   "url": "https://bricktheater.com/wp-json/tribe/events/v1/events",
+   "events": 36
+  },
+  {
+   "host": "societyillustrators.org",
+   "name": "Society of Illustrators",
+   "origin": "https://societyillustrators.org",
+   "lat": 40.7648187,
+   "lon": -73.966827,
+   "borough": "Manhattan",
+   "feed": "tribe",
+   "url": "https://societyillustrators.org/wp-json/tribe/events/v1/events",
+   "events": 30
+  },
+  {
+   "host": "cityparksfoundation.org",
+   "name": "Rumsey Playfield",
+   "origin": "https://cityparksfoundation.org",
+   "lat": 40.7725851,
+   "lon": -73.9702129,
+   "borough": "Manhattan",
+   "feed": "tribe",
+   "url": "https://cityparksfoundation.org/wp-json/tribe/events/v1/events",
+   "events": 29,
+   "skip": true,
+   "why": "City Parks Foundation programmes citywide -- SummerStage and It's My Park at McKinley, Fort Washington, Sunset, Highbridge, Alley Pond, Hunter's Point. The feed carries no per-event location, so all 113 would inherit one point at Rumsey Playfield in Central Park. Losing them is honest; placing them there is not."
   },
   {
    "host": "playmeadowlands.com",
@@ -180,40 +147,40 @@
    "borough": null,
    "feed": "tribe",
    "url": "https://playmeadowlands.com/wp-json/tribe/events/v1/events",
-   "events": 13
+   "events": 21
   },
   {
-   "host": "mvhm.org",
-   "name": "Mount Vernon Hotel Museum",
-   "origin": "https://mvhm.org",
-   "lat": 40.7605217,
-   "lon": -73.9597128,
+   "host": "here.org",
+   "name": "HERE Arts Center",
+   "origin": "https://here.org",
+   "lat": 40.7250601,
+   "lon": -74.0050764,
+   "borough": "Manhattan",
+   "feed": "ics",
+   "url": "http://here.org/shows?ical=1",
+   "events": 15
+  },
+  {
+   "host": "open-source-gallery.org",
+   "name": "Open Source Gallery",
+   "origin": "https://open-source-gallery.org",
+   "lat": 40.6623289,
+   "lon": -73.9892259,
+   "borough": "Brooklyn",
+   "feed": "tribe",
+   "url": "https://open-source-gallery.org/wp-json/tribe/events/v1/events",
+   "events": 11
+  },
+  {
+   "host": "www.mocanyc.org",
+   "name": "Museum of Chinese in America",
+   "origin": "https://www.mocanyc.org",
+   "lat": 40.7194554,
+   "lon": -73.9991571,
    "borough": "Manhattan",
    "feed": "tribe",
-   "url": "https://mvhm.org/wp-json/tribe/events/v1/events",
-   "events": 6
-  },
-  {
-   "host": "mocada.org",
-   "name": "MoCADA  Culture Lab II",
-   "origin": "https://mocada.org",
-   "lat": 40.6863854,
-   "lon": -73.9785143,
-   "borough": "Brooklyn",
-   "feed": "tribe",
-   "url": "https://mocada.org/wp-json/tribe/events/v1/events",
-   "events": 5
-  },
-  {
-   "host": "www.mocada.org",
-   "name": "Museum of Contemporary African Diasporan Arts",
-   "origin": "https://www.mocada.org",
-   "lat": 40.68535,
-   "lon": -73.9744276,
-   "borough": "Brooklyn",
-   "feed": "tribe",
-   "url": "https://www.mocada.org/wp-json/tribe/events/v1/events",
-   "events": 5
+   "url": "https://www.mocanyc.org/wp-json/tribe/events/v1/events",
+   "events": 9
   },
   {
    "host": "www.statenislandmuseum.org",
@@ -224,51 +191,29 @@
    "borough": "Staten Island",
    "feed": "tribe",
    "url": "https://www.statenislandmuseum.org/wp-json/tribe/events/v1/events",
+   "events": 6
+  },
+  {
+   "host": "mvhm.org",
+   "name": "Mount Vernon Hotel Museum",
+   "origin": "https://mvhm.org",
+   "lat": 40.7605217,
+   "lon": -73.9597128,
+   "borough": "Manhattan",
+   "feed": "tribe",
+   "url": "https://mvhm.org/wp-json/tribe/events/v1/events",
    "events": 4
   },
   {
-   "host": "www.louisarmstronghouse.org",
-   "name": "Louis Armstrong House Museum",
-   "origin": "https://www.louisarmstronghouse.org",
-   "lat": 40.75457,
-   "lon": -73.8615384,
-   "borough": "Queens",
+   "host": "lighthousemuseum.org",
+   "name": "National Lighthouse Museum",
+   "origin": "https://lighthousemuseum.org",
+   "lat": 40.6407356,
+   "lon": -74.0734107,
+   "borough": "Staten Island",
    "feed": "tribe",
-   "url": "https://www.louisarmstronghouse.org/wp-json/tribe/events/v1/events",
-   "events": 3
-  },
-  {
-   "host": "historichousetrust.org",
-   "name": "Lewis Howard Latimer House Museum",
-   "origin": "https://historichousetrust.org",
-   "lat": 40.7660962,
-   "lon": -73.829377,
-   "borough": "Queens",
-   "feed": "ics",
-   "url": "https://historichousetrust.org/events/?ical=1",
+   "url": "https://lighthousemuseum.org/wp-json/tribe/events/v1/events",
    "events": 2
-  },
-  {
-   "host": "spokethehub.org",
-   "name": "Spoke the Hub",
-   "origin": "https://spokethehub.org",
-   "lat": 40.6754153,
-   "lon": -73.9783171,
-   "borough": "Brooklyn",
-   "feed": "tribe",
-   "url": "https://spokethehub.org/wp-json/tribe/events/v1/events",
-   "events": 2
-  },
-  {
-   "host": "dyckmanfarmhouse.org",
-   "name": "Dyckman Farmhouse Museum",
-   "origin": "https://dyckmanfarmhouse.org",
-   "lat": 40.8673822,
-   "lon": -73.9228859,
-   "borough": "Manhattan",
-   "feed": "tribe",
-   "url": "https://dyckmanfarmhouse.org/wp-json/tribe/events/v1/events",
-   "events": 1
   },
   {
    "host": "www.howlarts.org",
@@ -279,6 +224,50 @@
    "borough": "Manhattan",
    "feed": "tribe",
    "url": "https://www.howlarts.org/wp-json/tribe/events/v1/events",
+   "events": 1
+  },
+  {
+   "host": "www.louisarmstronghouse.org",
+   "name": "Louis Armstrong House Museum",
+   "origin": "https://www.louisarmstronghouse.org",
+   "lat": 40.75457,
+   "lon": -73.8615384,
+   "borough": "Queens",
+   "feed": "tribe",
+   "url": "https://www.louisarmstronghouse.org/wp-json/tribe/events/v1/events",
+   "events": 1
+  },
+  {
+   "host": "mocada.org",
+   "name": "MoCADA  Culture Lab II",
+   "origin": "https://mocada.org",
+   "lat": 40.6863854,
+   "lon": -73.9785143,
+   "borough": "Brooklyn",
+   "feed": "tribe",
+   "url": "https://mocada.org/wp-json/tribe/events/v1/events",
+   "events": 1
+  },
+  {
+   "host": "www.mocada.org",
+   "name": "Museum of Contemporary African Diasporan Arts",
+   "origin": "https://www.mocada.org",
+   "lat": 40.68535,
+   "lon": -73.9744276,
+   "borough": "Brooklyn",
+   "feed": "tribe",
+   "url": "https://www.mocada.org/wp-json/tribe/events/v1/events",
+   "events": 1
+  },
+  {
+   "host": "spokethehub.org",
+   "name": "Spoke the Hub",
+   "origin": "https://spokethehub.org",
+   "lat": 40.6754153,
+   "lon": -73.9783171,
+   "borough": "Brooklyn",
+   "feed": "ics",
+   "url": "https://spokethehub.org/program/?ical=1",
    "events": 1
   },
   {

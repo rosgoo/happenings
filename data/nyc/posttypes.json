@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T05:05:45.387399+00:00",
+ "generated_at": "2027-01-01T16:29:22.567722+00:00",
  "probed": 668,
  "sites": [
   {
@@ -22,20 +22,20 @@
    "open": [
     {
      "base": "event",
-     "total": "270",
+     "total": "276",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "The Bronx Museum &#038; Storefront For Art And Architecture Present: Reimagining",
-     "sample_link": "https://bronxmuseum.org/event/reimagining-land-use/",
+     "sample_title": "Teen Council &#038; Lifelong Studio: WoodsWoman Method Workshop",
+     "sample_link": "https://bronxmuseum.org/event/teen-lifelong-woodswoman/",
      "slug": "event"
     },
     {
      "base": "exhibition",
-     "total": "144",
+     "total": "145",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Pablo Helguera: School of Panamerican Unrest",
-     "sample_link": "https://bronxmuseum.org/exhibition/pablo-helguera/",
+     "sample_title": "Through Our Eyes: Artwork from Teen Council Fall 2026",
+     "sample_link": "https://bronxmuseum.org/exhibition/through-our-eyes/",
      "slug": "exhibition"
     }
    ],
@@ -61,15 +61,15 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "47",
+     "total": "36",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Transit Walk: In Service with Christopher Payne and MTA Arts &#038; Design \u2013 Fro",
-     "sample_link": "https://www.nytransitmuseum.org/program/in-service-march/",
+     "sample_title": "Movers and Makers: Family Tour and Workshop",
+     "sample_link": "https://www.nytransitmuseum.org/program/movers-and-makers-family-tour-and-workshop-feb14/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 47,
+   "tribe": 36,
    "ics": {
     "url": "https://www.nytransitmuseum.org/programs/?ical=1",
     "vevents": 30
@@ -114,29 +114,29 @@
    "open": [
     {
      "base": "class",
-     "total": "138",
+     "total": "139",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Staten Island Children&#8217;s Museum: ShopRite Kidz Cook: Holiday Cookies",
-     "sample_link": "https://snug-harbor.org/class/staten-island-childrens-museum-shoprite-kidz-cook-holiday-cookies/",
+     "sample_title": "Staten Island Children&#8217;s Museum: ShopRite Kidz Cook: School Snack Pack",
+     "sample_link": "https://snug-harbor.org/class/staten-island-childrens-museum-shoprite-kidz-cook-school-snack-pack/",
      "slug": "class"
     },
     {
      "base": "event",
-     "total": "219",
+     "total": "230",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Evergreen Walk",
-     "sample_link": "https://snug-harbor.org/event/evergreen-walk-2/",
+     "sample_title": "Staten Island Children&#8217;s Museum: Early Childhood Resource Fair Free Admiss",
+     "sample_link": "https://snug-harbor.org/event/staten-island-childrens-museum-early-childhood-resource-fair-free-admission-day/",
      "slug": "event"
     },
     {
      "base": "exhibition",
-     "total": "1",
-     "returned": 1,
+     "total": "3",
+     "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Proximity Exhibition",
-     "sample_link": "https://snug-harbor.org/exhibition/proximity-exhibition/",
+     "sample_title": "Staten Island Children&#8217;s Museum: Model Train Show",
+     "sample_link": "https://snug-harbor.org/exhibition/staten-island-childrens-museum-model-train-show-2/",
      "slug": "exhibition"
     }
    ],
@@ -157,34 +157,58 @@
      "base": "exhibitions",
      "total": "19",
      "returned": 3,
-     "event_date_meta": [],
+     "event_date_meta": [
+      "_EventDateTimeSeparator",
+      "_EventEndDate",
+      "_EventEndDateUTC",
+      "_EventStartDate",
+      "_EventStartDateUTC",
+      "_EventTimeRangeSeparator",
+      "_EventTimezone"
+     ],
      "sample_title": "Stephanie Dinkins: Anchoring Home",
      "sample_link": "https://www.statenislandmuseum.org/exhibitions/stephanie-dinkins-anchoring-home/",
      "slug": "exhibitions"
     },
     {
      "base": "online-exhibitions",
-     "total": "25",
+     "total": "19",
      "returned": 3,
-     "event_date_meta": [],
-     "sample_title": "Mixed Media (ceramics, glass, paper, wood, wool, textiles)",
-     "sample_link": "https://www.statenislandmuseum.org/online-exhibitions/statenislandfineartsandcrafts/mixedmedia/",
+     "event_date_meta": [
+      "_EventDateTimeSeparator",
+      "_EventEndDate",
+      "_EventEndDateUTC",
+      "_EventStartDate",
+      "_EventStartDateUTC",
+      "_EventTimeRangeSeparator",
+      "_EventTimezone"
+     ],
+     "sample_title": "Searching for a Cure",
+     "sample_link": "https://www.statenislandmuseum.org/online-exhibitions/apart-together/searching-for-a-cure/",
      "slug": "online-exhibitions"
     },
     {
      "base": "tribe_events",
-     "total": "4",
+     "total": "6",
      "returned": 3,
-     "event_date_meta": [],
-     "sample_title": "Bird and Nature Walk:\u00a0Great Kills Park",
-     "sample_link": "https://www.statenislandmuseum.org/event/bird-and-nature-walk-great-kills-park-10/",
+     "event_date_meta": [
+      "_EventDateTimeSeparator",
+      "_EventEndDate",
+      "_EventEndDateUTC",
+      "_EventStartDate",
+      "_EventStartDateUTC",
+      "_EventTimeRangeSeparator",
+      "_EventTimezone"
+     ],
+     "sample_title": "Black History Month Art Workshops and Film Screenings \u2013 Collage",
+     "sample_link": "https://www.statenislandmuseum.org/event/black-history-month-art-workshops-and-film-screenings-collage/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 4,
+   "tribe": 6,
    "ics": {
     "url": "https://www.statenislandmuseum.org/events?ical=1",
-    "vevents": 4
+    "vevents": 6
    }
   },
   {
@@ -194,22 +218,9 @@
     "tribe_events": "tribe_events"
    },
    "drupal_types": null,
-   "open": [
-    {
-     "base": "tribe_events",
-     "total": "1",
-     "returned": 1,
-     "event_date_meta": [],
-     "sample_title": "Dyckman Farmhouse Museum Store Winter Sale",
-     "sample_link": "https://dyckmanfarmhouse.org/event/dyckman-farmhouse-museum-store-winter-sale/",
-     "slug": "tribe_events"
-    }
-   ],
-   "tribe": 1,
-   "ics": {
-    "url": "https://dyckmanfarmhouse.org/events/?ical=1",
-    "vevents": 1
-   }
+   "open": [],
+   "tribe": 0,
+   "ics": null
   },
   {
    "host": "www.moaf.org",
@@ -336,15 +347,15 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "52",
+     "total": "60",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Model Train Show",
-     "sample_link": "https://sichildrensmuseum.org/event/model-train-show-3/2026-12-27/",
+     "sample_title": "Weekend Walk &#8211; In! Workshop: Dotted Bouquets",
+     "sample_link": "https://sichildrensmuseum.org/event/weekend-walk-in-workshop-dotted-bouquets-3/2027-02-06/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 52,
+   "tribe": 62,
    "ics": {
     "url": "https://sichildrensmuseum.org/calendar/?ical=1",
     "vevents": 30
@@ -593,33 +604,9 @@
   {
    "host": "newyork.museumofillusions.us",
    "name": "Museum of Illusions",
-   "wp_types": {
-    "exhibit": "exhibit",
-    "exhibit-single": "exhibit-single",
-    "event": "event",
-    "current-event": "current-event"
-   },
+   "wp_types": null,
    "drupal_types": null,
-   "open": [
-    {
-     "base": "current-event",
-     "total": "1",
-     "returned": 1,
-     "event_date_meta": [],
-     "sample_title": "Share Your Most Mind-Bending Photo. Win a FREE Family Membership.",
-     "sample_link": "https://newyork.museumofillusions.us/current-event/share-your-most-mind-bending-photo-win-a-free-family-membership/",
-     "slug": "current-event"
-    },
-    {
-     "base": "exhibit",
-     "total": "3",
-     "returned": 3,
-     "event_date_meta": [],
-     "sample_title": "Illusion rooms",
-     "sample_link": "https://newyork.museumofillusions.us/exhibit/illusion-rooms/",
-     "slug": "exhibit"
-    }
-   ],
+   "open": [],
    "tribe": null,
    "ics": null
   },
@@ -661,33 +648,33 @@
    "open": [
     {
      "base": "product",
-     "total": "1216",
+     "total": "1246",
      "returned": 3,
      "event_date_meta": [
       "_ticket_end_date",
       "_ticket_start_date"
      ],
-     "sample_title": "Sketch Night 03/03/27 \u2022 Students and Seniors",
-     "sample_link": "https://societyillustrators.org/event/sketch-night-03-03-2027/",
+     "sample_title": "Wednesday Story Time 02-03-2027",
+     "sample_link": "https://societyillustrators.org/event/story-time-02-03-2027/",
      "slug": "product"
     },
     {
      "base": "tribe_events",
-     "total": "38",
+     "total": "34",
      "returned": 3,
      "event_date_meta": [
       "_ticket_end_date",
       "_ticket_start_date"
      ],
-     "sample_title": "Sketch Night at the Society",
-     "sample_link": "https://societyillustrators.org/event/sketch-night-03-03-2027/",
+     "sample_title": "Wednesday Story Time",
+     "sample_link": "https://societyillustrators.org/event/story-time-02-03-2027/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 33,
+   "tribe": 30,
    "ics": {
     "url": "https://societyillustrators.org/events/?ical=1",
-    "vevents": 30
+    "vevents": 29
    }
   },
   {
@@ -753,7 +740,9 @@
    "host": "visitnj.org",
    "name": "Afro-American Historical Society Museum",
    "wp_types": null,
-   "drupal_types": null,
+   "drupal_types": [
+    "node--event_pages"
+   ],
    "open": [],
    "tribe": null,
    "ics": null
@@ -777,18 +766,18 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "6",
-     "returned": 3,
+     "total": "2",
+     "returned": 2,
      "event_date_meta": [
       "_ticket_end_date",
       "_ticket_start_date"
      ],
-     "sample_title": "MoCADA New Year&#8217;s Eve Birthday Bash 2026",
-     "sample_link": "https://mocada.org/event/mocada-new-years-eve-birthday-bash-2026/",
+     "sample_title": "Brown Babies n\u2019 Books and Stories of a Colorful World Reading Challenge",
+     "sample_link": "https://mocada.org/event/brown-babies-n-books-and-stories-of-a-colorful-world-reading-challenge/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 5,
+   "tribe": 1,
    "ics": {
     "url": "http://mocada.org/events/word-to-mommy-a-comedy-tribute/?ical=1",
     "vevents": 1
@@ -841,27 +830,27 @@
    "open": [
     {
      "base": "product",
-     "total": "16",
+     "total": "28",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Holiday Gift Collection",
-     "sample_link": "https://casa-belvedere.org/product/holiday-gift-collection/",
+     "sample_title": "01/25 \u2022 Yoga",
+     "sample_link": "https://casa-belvedere.org/product/01-25-yoga/",
      "slug": "product"
     },
     {
      "base": "tribe_events",
-     "total": "13",
+     "total": "48",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Adult Paint &#038; Sip",
-     "sample_link": "https://casa-belvedere.org/event/adult-paint-sip-8/",
+     "sample_title": "Sunset Yoga",
+     "sample_link": "https://casa-belvedere.org/event/sunset-yoga-3/2027-01-04/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 13,
+   "tribe": 48,
    "ics": {
     "url": "https://casa-belvedere.org/events/?ical=1",
-    "vevents": 12
+    "vevents": 16
    }
   },
   {
@@ -892,11 +881,11 @@
    "open": [
     {
      "base": "upcoming-events",
-     "total": "125",
+     "total": "136",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "12pm &amp; 3pm Guided Tour Session",
-     "sample_link": "https://museumbanksy.com/upcoming-events/tours25/",
+     "sample_title": "Date Night at the Banksy Museum",
+     "sample_link": "https://museumbanksy.com/upcoming-events/date-night-at-the-banksy-museum/",
      "slug": "upcoming-events"
     }
    ],
@@ -998,11 +987,11 @@
    "open": [
     {
      "base": "event",
-     "total": "24",
+     "total": "31",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Alex Da Corte\u2019s <em>ROY G BIV</em> (2022)",
-     "sample_link": "https://www.guggenheim.org/event/alex-da-cortes-roy-g-biv-2022",
+     "sample_title": "Art Cart",
+     "sample_link": "https://www.guggenheim.org/event/art-cart",
      "slug": "event"
     },
     {
@@ -1034,9 +1023,22 @@
     "tribe_events": "tribe_events"
    },
    "drupal_types": null,
-   "open": [],
-   "tribe": 0,
-   "ics": null
+   "open": [
+    {
+     "base": "tribe_events",
+     "total": "2",
+     "returned": 2,
+     "event_date_meta": [],
+     "sample_title": "Lighthouses are for Lovers and Friends!",
+     "sample_link": "https://lighthousemuseum.org/event/lighthouses-are-for-lovers-and-friends-3/",
+     "slug": "tribe_events"
+    }
+   ],
+   "tribe": 2,
+   "ics": {
+    "url": "https://lighthousemuseum.org/events/?ical=1",
+    "vevents": 2
+   }
   },
   {
    "host": "www.prospectpark.org",
@@ -1048,15 +1050,15 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "1107",
+     "total": "1035",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Third Life: Ikebana Exhibit",
-     "sample_link": "https://www.prospectpark.org/event/third-life-ikebana-exhibit/2027-01-08/",
+     "sample_title": "Winter Tea in Prospect Park",
+     "sample_link": "https://www.prospectpark.org/event/winter-tea-in-prospect-park-4/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 529,
+   "tribe": 477,
    "ics": {
     "url": "https://www.prospectpark.org/events/?ical=1",
     "vevents": 30
@@ -1178,11 +1180,11 @@
    "open": [
     {
      "base": "event",
-     "total": "659",
+     "total": "665",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Yoga at NMOA",
-     "sample_link": "https://newarkmuseumart.org/event/yoga-at-nmoa-2027/",
+     "sample_title": "Planetarium Shows",
+     "sample_link": "https://newarkmuseumart.org/event/planetarium-shows-2027-mar/",
      "slug": "event"
     },
     {
@@ -1210,7 +1212,7 @@
   {
    "host": "patersonmuseum.com",
    "name": "Paterson Museum",
-   "wp_types": null,
+   "wp_types": {},
    "drupal_types": null,
    "open": [],
    "tribe": null,
@@ -1245,18 +1247,18 @@
     },
     {
      "base": "tribe_events",
-     "total": "6",
+     "total": "4",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "The Written Word: Reading and Writing at the Mount Vernon Hotel",
-     "sample_link": "https://mvhm.org/event/the-written-word-reading-and-writing-at-the-mount-vernon-hotel/",
+     "sample_title": "Discover Another New York Tour and Tasting",
+     "sample_link": "https://mvhm.org/event/discover-another-new-york-tour-and-tasting/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 6,
+   "tribe": 4,
    "ics": {
     "url": "https://mvhm.org/events/?ical=1",
-    "vevents": 6
+    "vevents": 4
    }
   },
   {
@@ -1269,14 +1271,14 @@
    "open": [
     {
      "base": "ch_events",
-     "total": "1574",
+     "total": "1586",
      "returned": 3,
      "event_date_meta": [
       "_ch_exhibition_on_view_date",
       "_ch_exhibition_to_date"
      ],
-     "sample_title": "Drop-in Sketching in the Galleries",
-     "sample_link": "https://www.cooperhewitt.org/event/drop-in-sketching-in-the-galleries-02-13-2027/",
+     "sample_title": "Jamaican Frequencies: A Dark Lab Sensorial Activation of Frederic Church\u2019s Botan",
+     "sample_link": "https://www.cooperhewitt.org/event/jamaican-frequencies-a-dark-lab-sensorial-activation-of-frederic-churchs-botanical-sketches-of-jamaica-01-13-2027/",
      "slug": "ch_events"
     }
    ],
@@ -1320,15 +1322,15 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "201",
+     "total": "190",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Workshop: Las casitas de jengibre/Gingerbread Houses with Casa Lu!*",
-     "sample_link": "https://cmom.org/event/workshop-las-casitas-de-jengibre-gingerbread-houses-with-casa-lu/2026-12-13/1/",
+     "sample_title": "Alma Woodsey Thomas Inspired Shape Drawings",
+     "sample_link": "https://cmom.org/event/alma-woodsey-thomas-inspired-shape-drawings/2027-02-23/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 205,
+   "tribe": 193,
    "ics": {
     "url": "https://www.cmom.org/events/?ical=1",
     "vevents": 30
@@ -1365,11 +1367,11 @@
    "open": [
     {
      "base": "events",
-     "total": "53",
+     "total": "55",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Virtual Parlor Chat: Restoration and Accessibility Project Update",
-     "sample_link": "https://morrisjumel.org/events/virtual-parlor-chat-restoration-and-accessibility-project-update/",
+     "sample_title": "Virtual Parlor Chat: 1777, A Revolutionary New Year",
+     "sample_link": "https://morrisjumel.org/events/virtual-parlor-chat-1777-a-revolutionary-new-year/",
      "slug": "events"
     },
     {
@@ -1465,30 +1467,10 @@
      "sample_title": "Wyckoff From Home",
      "sample_link": "https://historichousetrust.org/event/wyckoff-from-home/",
      "slug": "event"
-    },
-    {
-     "base": "tribe_events",
-     "total": "2",
-     "returned": 2,
-     "event_date_meta": [
-      "_EventDateTimeSeparator",
-      "_EventEndDate",
-      "_EventEndDateUTC",
-      "_EventStartDate",
-      "_EventStartDateUTC",
-      "_EventTimeRangeSeparator",
-      "_EventTimezone"
-     ],
-     "sample_title": "&#8220;Founding Principals&#8221; Exhibition",
-     "sample_link": "https://historichousetrust.org/calendar-event/founding-principals-exhibition/",
-     "slug": "tribe_events"
     }
    ],
    "tribe": 0,
-   "ics": {
-    "url": "https://historichousetrust.org/events/?ical=1",
-    "vevents": 2
-   }
+   "ics": null
   },
   {
    "host": "queenshistoricalsociety.org",
@@ -1509,18 +1491,18 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "6",
+     "total": "3",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Free Guided Tours Day",
-     "sample_link": "https://www.louisarmstronghouse.org/event-details/free-guided-tours-day/",
+     "sample_title": "NYC Neighborhood Oral History Winter Social",
+     "sample_link": "https://www.louisarmstronghouse.org/event-details/nyc-neighborhood-oral-history-winter-social/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 3,
+   "tribe": 1,
    "ics": {
     "url": "https://www.louisarmstronghouse.org/events/?ical=1",
-    "vevents": 6
+    "vevents": 3
    }
   },
   {
@@ -1542,11 +1524,11 @@
    "open": [
     {
      "base": "exhibition",
-     "total": "285",
+     "total": "286",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Community Ofrenda: Where Memory Becomes Home",
-     "sample_link": "https://queensmuseum.org/exhibition/community-ofrenda-altar-where-memory-becomes-home-2026/",
+     "sample_title": "Research in the World\u2019s Fair Collections",
+     "sample_link": "https://queensmuseum.org/exhibition/research-in-the-worlds-fair-collections/",
      "slug": "exhibition"
     }
    ],
@@ -1590,41 +1572,29 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "489",
+     "total": "511",
      "returned": 3,
      "event_date_meta": [
       "_ticket_end_date",
       "_ticket_start_date"
      ],
-     "sample_title": "OPEN HOURS",
-     "sample_link": "https://waterfrontmuseum.org/event/open-hours-3-2/2026-12-03/",
+     "sample_title": "Boat Banter on the Barge",
+     "sample_link": "https://waterfrontmuseum.org/event/boat-banter-on-the-barge-8/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 205,
+   "tribe": 212,
    "ics": {
-    "url": "https://waterfrontmuseum.org/events/?ical=1",
-    "vevents": 2
+    "url": "https://waterfrontmuseum.org/event/four-paintings/?ical=1",
+    "vevents": 1
    }
   },
   {
    "host": "www.noguchi.org",
    "name": "The Noguchi Museum",
-   "wp_types": {
-    "exhibition": "exhibition"
-   },
+   "wp_types": null,
    "drupal_types": null,
-   "open": [
-    {
-     "base": "exhibition",
-     "total": "135",
-     "returned": 3,
-     "event_date_meta": [],
-     "sample_title": "Noguchi to Asawa: Designing Postwar America",
-     "sample_link": "https://www.noguchi.org/museum/exhibitions/view/noguchi-to-asawa-designing-postwar-america/",
-     "slug": "exhibition"
-    }
-   ],
+   "open": [],
    "tribe": null,
    "ics": null
   },
@@ -1694,30 +1664,30 @@
     },
     {
      "base": "product",
-     "total": "748",
+     "total": "763",
      "returned": 3,
      "event_date_meta": [
       "_ticket_end_date",
       "_ticket_start_date"
      ],
-     "sample_title": "Livestream RSVP",
-     "sample_link": "https://posterhouse.org/event/the-blues-went-everywhere-gunther-kieser-black-american-music-abroad/",
+     "sample_title": "In-Person RSVP",
+     "sample_link": "https://posterhouse.org/event/open-studio-tabletop-letterpress-5/",
      "slug": "product"
     },
     {
      "base": "tribe_events",
-     "total": "62",
+     "total": "60",
      "returned": 3,
      "event_date_meta": [
       "_ticket_end_date",
       "_ticket_start_date"
      ],
-     "sample_title": "The Blues Went Everywhere: G\u00fcnther Kieser &#038; Black American Music Abroad",
-     "sample_link": "https://posterhouse.org/event/the-blues-went-everywhere-gunther-kieser-black-american-music-abroad/",
+     "sample_title": "Open Studio: Tabletop Letterpress",
+     "sample_link": "https://posterhouse.org/event/open-studio-tabletop-letterpress-5/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 63,
+   "tribe": 60,
    "ics": null
   },
   {
@@ -1748,25 +1718,9 @@
     "tribe_events": "tribe_events"
    },
    "drupal_types": null,
-   "open": [
-    {
-     "base": "tribe_events",
-     "total": "18",
-     "returned": 3,
-     "event_date_meta": [
-      "_ticket_end_date",
-      "_ticket_start_date"
-     ],
-     "sample_title": "Charles Dickens: The Man Who Saved Christmas Lecture",
-     "sample_link": "https://libertyhall.kean.edu/events-and-performances/charles-dickens-the-man-who-save-christmas-lecture/",
-     "slug": "tribe_events"
-    }
-   ],
-   "tribe": 18,
-   "ics": {
-    "url": "https://libertyhall.kean.edu/events/?ical=1",
-    "vevents": 18
-   }
+   "open": [],
+   "tribe": 0,
+   "ics": null
   },
   {
    "host": "www.jerseyexplorers.org",
@@ -1798,11 +1752,30 @@
   {
    "host": "www.mocanyc.org",
    "name": "Museum of Chinese in America",
-   "wp_types": null,
+   "wp_types": {
+    "eventbrite_events": "eventbrite_events",
+    "tribe_events": "tribe_events"
+   },
    "drupal_types": null,
-   "open": [],
-   "tribe": null,
-   "ics": null
+   "open": [
+    {
+     "base": "tribe_events",
+     "total": "12",
+     "returned": 3,
+     "event_date_meta": [
+      "_ticket_end_date",
+      "_ticket_start_date"
+     ],
+     "sample_title": "MOCA TALKS with Leonard Marcus",
+     "sample_link": "https://mocanyc.org/event/moca-talks-with-leonard-marcus/",
+     "slug": "tribe_events"
+    }
+   ],
+   "tribe": 9,
+   "ics": {
+    "url": "https://www.mocanyc.org/calendar/?ical=1",
+    "vevents": 12
+   }
   },
   {
    "host": "njahof.org",
@@ -1841,7 +1814,7 @@
    "open": [
     {
      "base": "product",
-     "total": "53",
+     "total": "50",
      "returned": 3,
      "event_date_meta": [],
      "sample_title": "Art Lab Gift Certificates",
@@ -2021,24 +1994,24 @@
    "open": [
     {
      "base": "class",
-     "total": "14",
+     "total": "16",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "The Gold of Japan: Gild Your Own Chopsticks with Kanazawa Gold Leaf",
-     "sample_link": "https://resobox.com/class/kinpaku-gold-leaf/",
+     "sample_title": "Kokedama: Make Two Living Moss Balls",
+     "sample_link": "https://resobox.com/class/kokedama/",
      "slug": "class"
     },
     {
      "base": "tribe_events",
-     "total": "48",
+     "total": "51",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Nerikiri Wagashi: Japanese Sculpted Confectionery \u2013 Winter Peony, Celebration Pl",
-     "sample_link": "https://resobox.com/event/nerikiri-wagashi-japanese-sculpted-confectionery-winter-peony-celebration-plum-and-lucky-bell-afternoon/",
+     "sample_title": "Sumi-E: Japanese Ink Painting \u2013 Plum Blossom",
+     "sample_link": "https://resobox.com/event/sumi-e-plum-blossom-february-2/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 47,
+   "tribe": 50,
    "ics": {
     "url": "https://resobox.com/events/?ical=1",
     "vevents": 30
@@ -2554,11 +2527,11 @@
    "open": [
     {
      "base": "exhibitions",
-     "total": "51",
+     "total": "52",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "It&#8217;s A Secret",
-     "sample_link": "https://www.marchgallery.org/exhibitions/its-a-secret/",
+     "sample_title": "Always On My Mind",
+     "sample_link": "https://www.marchgallery.org/exhibitions/always-on-my-mind/",
      "slug": "exhibitions"
     }
    ],
@@ -3178,7 +3151,7 @@
    "open": [
     {
      "base": "exhibitions",
-     "total": "343",
+     "total": "344",
      "returned": 3,
      "event_date_meta": [],
      "sample_title": "The Object",
@@ -3513,14 +3486,14 @@
    "open": [
     {
      "base": "event",
-     "total": "46",
+     "total": "29",
      "returned": 3,
      "event_date_meta": [
       "_eventorganiser_schedule_start_finish",
       "_eventorganiser_schedule_start_start"
      ],
-     "sample_title": "Made in NYC at Union Square Holiday Market",
-     "sample_link": "https://www.pratt.edu/events/made-in-nyc-at-union-square-holiday-market/",
+     "sample_title": "Pratt Sessions: Winka Dubbeldam",
+     "sample_link": "https://www.pratt.edu/events/pratt-sessions-winka-dubbeldam/",
      "slug": "event"
     },
     {
@@ -3654,18 +3627,18 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "2",
-     "returned": 2,
+     "total": "1",
+     "returned": 1,
      "event_date_meta": [],
-     "sample_title": "Bethany Eden Jacobson Book Launch",
-     "sample_link": "https://www.howlarts.org/event/bethany-eden-jacobson-book-launch/",
+     "sample_title": "SEIDSHOW SPECTACULAR",
+     "sample_link": "https://www.howlarts.org/event/seidshow-spectacular/",
      "slug": "tribe_events"
     }
    ],
    "tribe": 1,
    "ics": {
     "url": "https://www.howlarts.org/events/?ical=1",
-    "vevents": 2
+    "vevents": 1
    }
   },
   {
@@ -3867,18 +3840,18 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "6",
-     "returned": 3,
+     "total": "2",
+     "returned": 2,
      "event_date_meta": [
       "_ticket_end_date",
       "_ticket_start_date"
      ],
-     "sample_title": "MoCADA New Year&#8217;s Eve Birthday Bash 2026",
-     "sample_link": "https://mocada.org/event/mocada-new-years-eve-birthday-bash-2026/",
+     "sample_title": "Brown Babies n\u2019 Books and Stories of a Colorful World Reading Challenge",
+     "sample_link": "https://mocada.org/event/brown-babies-n-books-and-stories-of-a-colorful-world-reading-challenge/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 5,
+   "tribe": 1,
    "ics": {
     "url": "http://mocada.org/events/word-to-mommy-a-comedy-tribute/?ical=1",
     "vevents": 1
@@ -4072,11 +4045,11 @@
    "open": [
     {
      "base": "lpr_events",
-     "total": "6877",
+     "total": "6912",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Teenage Fanclub",
-     "sample_link": "https://lpr.com/lpr_events/tf0227nyc/",
+     "sample_title": "Sasha Velour&#8217;s NightGowns",
+     "sample_link": "https://lpr.com/lpr_events/svmay27nyc/",
      "slug": "lpr_events"
     },
     {
@@ -4229,21 +4202,9 @@
   {
    "host": "www.mckittrickhotel.com",
    "name": "The McKittrick Hotel",
-   "wp_types": {
-    "product": "product"
-   },
+   "wp_types": null,
    "drupal_types": null,
-   "open": [
-    {
-     "base": "product",
-     "total": "14",
-     "returned": 3,
-     "event_date_meta": [],
-     "sample_title": "Antique Mask Keychain",
-     "sample_link": "https://mckittrickhotel.com/product/mask-keychain/",
-     "slug": "product"
-    }
-   ],
+   "open": [],
    "tribe": null,
    "ics": null
   },
@@ -4446,11 +4407,11 @@
    "open": [
     {
      "base": "performance",
-     "total": "296",
+     "total": "299",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "NYNL December 2026",
-     "sample_link": "https://thewildproject.org/performances/8232/",
+     "sample_title": "Swim Up Bar",
+     "sample_link": "https://thewildproject.org/performances/swim-up-bar/",
      "slug": "performance"
     },
     {
@@ -4568,7 +4529,7 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "51",
+     "total": "36",
      "returned": 3,
      "event_date_meta": [],
      "sample_title": "The Exponential Festival: Target Practice",
@@ -4576,10 +4537,10 @@
      "slug": "tribe_events"
     }
    ],
-   "tribe": 51,
+   "tribe": 36,
    "ics": {
     "url": "https://www.bricktheater.com/events?ical=1",
-    "vevents": 15
+    "vevents": 36
    }
   },
   {
@@ -4741,7 +4702,9 @@
    "host": "vineyardtheatre.org",
    "name": "Vineyard Theatre",
    "wp_types": {
-    "shows": "shows"
+    "shows": "shows",
+    "ajde_events": "ajde_events",
+    "tribe_events": "tribe_events"
    },
    "drupal_types": null,
    "open": [
@@ -4750,12 +4713,12 @@
      "total": "41",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "EMERGING ARTISTS CELEBRATION 2026",
-     "sample_link": "https://vineyardtheatre.org/shows/emerging-artists-celebration-2026/",
+     "sample_title": "PETRA",
+     "sample_link": "https://vineyardtheatre.org/shows/petra/",
      "slug": "shows"
     }
    ],
-   "tribe": null,
+   "tribe": 0,
    "ics": null
   },
   {
@@ -4778,7 +4741,7 @@
    "tribe": 0,
    "ics": {
     "url": "http://here.org/shows?ical=1",
-    "vevents": 16
+    "vevents": 15
    }
   },
   {
@@ -4804,11 +4767,11 @@
    "open": [
     {
      "base": "event",
-     "total": "1515",
+     "total": "1517",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "FAGGOTICA",
-     "sample_link": "https://newyorklivearts.org/event/faggotica/",
+     "sample_title": "Memory Palace Film Series",
+     "sample_link": "https://newyorklivearts.org/event/memory-palace-films/",
      "slug": "event"
     },
     {
@@ -4822,11 +4785,11 @@
     },
     {
      "base": "show-programs",
-     "total": "27",
+     "total": "28",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Activating the Decolonization Rider",
-     "sample_link": "https://newyorklivearts.org/show-programs/activating-the-decolonization-rider/",
+     "sample_title": "CONDOLENCE Or a Rug &amp; An Elf",
+     "sample_link": "https://newyorklivearts.org/show-programs/condolence-or-a-rug-an-elf/",
      "slug": "show-programs"
     }
    ],
@@ -4843,11 +4806,11 @@
    "open": [
     {
      "base": "production",
-     "total": "10",
+     "total": "111",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Rhinoceros",
-     "sample_link": "https://www.roundabouttheatre.org/production/2026-2027-season/rhinoceros/",
+     "sample_title": "Don&#8217;t Dress For Dinner",
+     "sample_link": "https://www.roundabouttheatre.org/production/2011-2012-season/don-t-dress-for-dinner/",
      "slug": "production"
     }
    ],
@@ -5179,7 +5142,7 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "90",
+     "total": "75",
      "returned": 3,
      "event_date_meta": [],
      "sample_title": "The Shaughraun",
@@ -5187,7 +5150,7 @@
      "slug": "tribe_events"
     }
    ],
-   "tribe": 90,
+   "tribe": 75,
    "ics": {
     "url": "https://stannswarehouse.org/events/?ical=1",
     "vevents": 30
@@ -5203,18 +5166,18 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "41",
+     "total": "29",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "It&#8217;s My Park at McKinley Park",
-     "sample_link": "https://cityparksfoundation.org/events/its-my-park-at-mckinley-park-61/",
+     "sample_title": "It&#8217;s My Park at Tompkins Square Park",
+     "sample_link": "https://cityparksfoundation.org/events/its-my-park-at-tompkins-square-park-30/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 41,
+   "tribe": 29,
    "ics": {
     "url": "https://cityparksfoundation.org/calendar?ical=1",
-    "vevents": 30
+    "vevents": 29
    }
   },
   {
@@ -5310,7 +5273,7 @@
   {
    "host": "www.northshoretowers.com",
    "name": "North Shore Towers Cinema",
-   "wp_types": {},
+   "wp_types": null,
    "drupal_types": null,
    "open": [],
    "tribe": null,
@@ -5353,7 +5316,7 @@
    "open": [
     {
      "base": "product",
-     "total": "77",
+     "total": "75",
      "returned": 3,
      "event_date_meta": [],
      "sample_title": "Metrograph Tote Bag",
@@ -5685,21 +5648,21 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "3",
-     "returned": 3,
+     "total": "1",
+     "returned": 1,
      "event_date_meta": [
       "_ticket_end_date",
       "_ticket_start_date"
      ],
-     "sample_title": "Wheelhouse: Round #12 Dec 12 7:30 PM &#8211; 9:00 PM EST",
-     "sample_link": "https://spokethehub.org/event/wheelhouse-round-12/",
+     "sample_title": "Save these dates!",
+     "sample_link": "https://spokethehub.org/event/save-these-dates/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 2,
+   "tribe": 0,
    "ics": {
     "url": "https://spokethehub.org/program/?ical=1",
-    "vevents": 3
+    "vevents": 1
    }
   },
   {
@@ -5712,11 +5675,11 @@
    "open": [
     {
      "base": "product",
-     "total": "2805",
+     "total": "2816",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "2973",
-     "sample_link": "https://oliphantstudio.com/backdrop-rentals/2973/",
+     "sample_title": "3000",
+     "sample_link": "https://oliphantstudio.com/backdrop-rentals/3000/",
      "slug": "product"
     }
    ],
@@ -5980,11 +5943,11 @@
    "open": [
     {
      "base": "programs",
-     "total": "811",
+     "total": "818",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "2026 RU Year-End Appeal",
-     "sample_link": "https://residencyunlimited.org/programs/2026-ru-year-end-appeal/",
+     "sample_title": "RU Workshop:  The Altered Image: Storytelling Through Photo Collage &#038; Mixed",
+     "sample_link": "https://residencyunlimited.org/programs/ru-workshop-the-altered-image-storytelling-through-photo-collage-mixed-media/",
      "slug": "programs"
     },
     {
@@ -6237,7 +6200,7 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "21",
+     "total": "11",
      "returned": 3,
      "event_date_meta": [],
      "sample_title": "Winter Play Day at the KoKo Lot",
@@ -6245,10 +6208,10 @@
      "slug": "tribe_events"
     }
    ],
-   "tribe": 21,
+   "tribe": 11,
    "ics": {
     "url": "https://open-source-gallery.org/events/?ical=1",
-    "vevents": 21
+    "vevents": 11
    }
   },
   {
@@ -6279,11 +6242,11 @@
    "open": [
     {
      "base": "product",
-     "total": "611",
+     "total": "629",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "CHINESE EXPORT PORCELAIN AMORIAL CHARGER",
-     "sample_link": "https://www.levygalleries.com/product/chinese-export-porcelain-amorial-charger/",
+     "sample_title": "THE RANLETT-RUST FAMILY CHIPPENDALE BOMB\u00c9 SLANT-FRONT DESK",
+     "sample_link": "https://www.levygalleries.com/product/the-ranlett-rust-family-chippendale-bombe-slant-front-desk/",
      "slug": "product"
     }
    ],
@@ -6437,11 +6400,11 @@
    "open": [
     {
      "base": "cec_event",
-     "total": "65",
+     "total": "88",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Silver &#038; Bronze Exclusive: Gold Preview Week",
-     "sample_link": "https://www.chuckecheese.com/?cec_event=silver-bronze-exclusive-gold-preview-week-2",
+     "sample_title": "Member Exclusive: 2 Extra Large 1-Topping Pizzas",
+     "sample_link": "https://www.chuckecheese.com/?cec_event=member-exclusive-2-extra-large-1-topping-pizzas",
      "slug": "cec_event"
     }
    ],
@@ -6570,7 +6533,7 @@
   {
    "host": "bowl360astoria.com",
    "name": "Bowl 360 Astoria",
-   "wp_types": {},
+   "wp_types": null,
    "drupal_types": null,
    "open": [],
    "tribe": null,
@@ -6626,7 +6589,8 @@
    "name": "Wollman Rink",
    "wp_types": {
     "class": "class",
-    "event": "event"
+    "event": "event",
+    "wrn_event": "wrn_event"
    },
    "drupal_types": null,
    "open": [
@@ -6641,12 +6605,21 @@
     },
     {
      "base": "event",
-     "total": "8",
+     "total": "7",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Nightmare Before Christmas",
-     "sample_link": "https://wollmanrinknyc.com/movie-night-on-the-overlook-nightmare-before-christmas/",
+     "sample_title": "Largest Ice Skating Lesson | Guinness World Records\u2122 Official Attempt",
+     "sample_link": "https://www.guinnessworldrecords.com/client-events/largest-ice-skating-lesson?utm_source=wollmanrinknyc.com",
      "slug": "event"
+    },
+    {
+     "base": "wrn_event",
+     "total": "27",
+     "returned": 3,
+     "event_date_meta": [],
+     "sample_title": "Movie Night: The Polar Express",
+     "sample_link": "https://wollmanrinknyc.com/events/movie-night-the-polar-express/",
+     "slug": "wrn_event"
     }
    ],
    "tribe": null,
@@ -6751,11 +6724,11 @@
     },
     {
      "base": "single-program",
-     "total": "1323",
+     "total": "1295",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Parties",
-     "sample_link": "https://goldfishswimschool.com/farmington-ct/programs/parties/",
+     "sample_title": "Free Baby Lessons",
+     "sample_link": "https://goldfishswimschool.com/yorba-linda/programs/free-baby-lessons/",
      "slug": "single-program"
     }
    ],
@@ -6920,11 +6893,11 @@
     },
     {
      "base": "single-program",
-     "total": "1323",
+     "total": "1295",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Parties",
-     "sample_link": "https://goldfishswimschool.com/farmington-ct/programs/parties/",
+     "sample_title": "Free Baby Lessons",
+     "sample_link": "https://goldfishswimschool.com/yorba-linda/programs/free-baby-lessons/",
      "slug": "single-program"
     }
    ],
@@ -7582,15 +7555,15 @@
    "open": [
     {
      "base": "tribe_events",
-     "total": "13",
+     "total": "20",
      "returned": 3,
      "event_date_meta": [],
-     "sample_title": "Kyla Nicole Healey &#8211; Dinner &#038; Show",
-     "sample_link": "https://playmeadowlands.com/event/kyla-nicole-healey-dinner-a-show/",
+     "sample_title": "Best Track Sangwich",
+     "sample_link": "https://playmeadowlands.com/event/best-track-sangwich/",
      "slug": "tribe_events"
     }
    ],
-   "tribe": 13,
+   "tribe": 21,
    "ics": {
     "url": "https://playmeadowlands.com/event/seafood_fest?ical=1",
     "vevents": 1
